@@ -2402,17 +2402,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:25 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Europace", year:"2026", pmid:"42995413",
-    author:"Verma A et al.", pubdate:"02.12.2026",
-    added:"06.11.2026",
-    title:"Vorhof-Niederspannungsareale als Risikofaktor für Flimmern-Rezidive nach Ablation",
-    sum:"PULSAR-IDE-Studie mit 82 Patienten zu Niederspannungsarealen (LVA) im linken Vorhof vor Pulmonalvenenisolation mit gepulstem Feld mittels neuer 122-Elektrodenkatheter; Follow-up 12 Monate mit transtelefonischem Monitoring.",
-    result:"Spannungsschwelle von 1,0 mV optimal zur LVA-Definition (ROC-AUC 0,735). LVA-Fläche ≥11,6% prädikte Vorhofflimmernrezidiv. Freiheit von Arrhythmien nach 12 Monaten 84,6% unter dem LVA-Schwellenwert versus 52,9% über dem Schwellenwert. LVA war stärkster Rezidivprädiktor in Multivarianzanalyse.",
-    transfer:"Neue Ablationskatheter-Technologie; europäische und nordamerikanische Zentren, Ergebnis auf spezialisierte Zentren anwendbar."
+    journal:"Am J Cardiol", year:"2026", pmid:"43119264",
+    author:"Mbapah LT et al.", pubdate:"01.12.2026",
+    added:"01.12.2026",
+    title:"Immuntherapie erhöht Vorhofflimmern-Risiko: 3% Inzidenz nach Checkpoint-Inhibitoren",
+    sum:"Systematische Übersicht und Metaanalyse von 8 Beobachtungsstudien mit 18.302 ICI-behandelten Patienten und 494 Ereignissen zu neu auftretendem Vorhofflimmern, Timing und klinischen Risikofaktoren.",
+    result:"Gepoolte Inzidenzproportion für neu aufgetretenes Vorhofflimmern 3,0% (95%-KI 1,9–4,7%; I²=94,4%). Gepoolte Inzidenzrate 24,7 pro 1.000 Personenjahre (95%-KI 10,4–58,8; I²=97,7%). Mediane Zeit bis Onset 101–175 Tage nach ICI-Start. Assoziierte Faktoren: Alter, männliches Geschlecht, Anti-CTLA-4-Monotherapie, Lungenkarzinom, immunbedingte Nephritis.",
+    transfer:"Globale Krebstherapiedaten; Vorhofflimmern-Risiko ist therapie- und nicht grundkrankheiitsabhängig."
   },
   {
     journal:"Int J Cardiol", year:"2026", pmid:"43119086",
@@ -2422,15 +2422,6 @@ const STUDIES = [
     sum:"Analyse von 13.594 Vorhofflimmern-Hospitalisierungen (6.871 mit Herzinsuffizienz) aus griechischen und deutschen Zentren zur Vorhersage der Liegedauer und ihrem Zusammenhang mit Langzeitsterblichkeit.",
     result:"Mediane Liegedauer 5 Tage mit Herzinsuffizienz vs. 3 Tage ohne (p&lt;0,001). Unabhängige Prädiktoren längerer Liegedauer: Herzinsuffizienz (Inzidenzratenverhältnis 1,27), akutes Nierenschaden (1,54; +2,5 Tage), Herzstillstand (1,44; +2,2 Tage), chronische Nierenkrankheit (1,31). Liegedauer ≥8 Tage vorhersagbar (C-Index 0,73). Liegedauer prädizierte unabhängig Mortalität (HR 1,09 pro 5 Tage; 95%-KI 1,06–1,11).",
     transfer:"Griechische und deutsche Klinikeigenschaften; vergleichbare Dokumentationsstandards in Südosteuropa und Deutschland."
-  },
-  {
-    journal:"Am J Cardiol", year:"2026", pmid:"43119264",
-    author:"Mbapah LT et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"Immuntherapie erhöht Vorhofflimmern-Risiko: 3% Inzidenz nach Checkpoint-Inhibitoren",
-    sum:"Systematische Übersicht und Metaanalyse von 8 Beobachtungsstudien mit 18.302 ICI-behandelten Patienten und 494 Ereignissen zu neu auftretendem Vorhofflimmern, Timing und klinischen Risikofaktoren.",
-    result:"Gepoolte Inzidenzproportion für neu aufgetretenes Vorhofflimmern 3,0% (95%-KI 1,9–4,7%; I²=94,4%). Gepoolte Inzidenzrate 24,7 pro 1.000 Personenjahre (95%-KI 10,4–58,8; I²=97,7%). Mediane Zeit bis Onset 101–175 Tage nach ICI-Start. Assoziierte Faktoren: Alter, männliches Geschlecht, Anti-CTLA-4-Monotherapie, Lungenkarzinom, immunbedingte Nephritis.",
-    transfer:"Globale Krebstherapiedaten; Vorhofflimmern-Risiko ist therapie- und nicht grundkrankheiitsabhängig."
   },
   {
     journal:"Eur Heart J", year:"2026", pmid:"43081933",
@@ -2450,20 +2441,38 @@ const STUDIES = [
     result:"In der ECPR-Gruppe überlebten 57 von 144 Patienten (40%) bis zur Krankenhausentlassung gegenüber 17 von 87 (20%) in der Kontrollgruppe (Odds Ratio 2,72; 95%-KI 1,59–4,66; p=0,002). Nach 6 Monaten hatten 51 von 141 Patienten (36%) ein günstiges neurologisches Ergebnis in der ECPR-Gruppe versus 11 von 85 (13%) in der Kontrolle (OR 4,22; 95%-KI 2,82–6,32). Schwerwiegende Nebenereignisse traten in 32 versus 11 Fällen auf.",
     transfer:"Niederländisches Gesundheitssystem mit koordinierter Notfallstruktur; Modell für spezialisierte Versorgungszentren übertragbar."
   },
+  {
+    journal:"Europace", year:"2026", pmid:"42995413",
+    author:"Verma A et al.", pubdate:"02.12.2026",
+    added:"06.11.2026",
+    title:"Vorhof-Niederspannungsareale als Risikofaktor für Flimmern-Rezidive nach Ablation",
+    sum:"PULSAR-IDE-Studie mit 82 Patienten zu Niederspannungsarealen (LVA) im linken Vorhof vor Pulmonalvenenisolation mit gepulstem Feld mittels neuer 122-Elektrodenkatheter; Follow-up 12 Monate mit transtelefonischem Monitoring.",
+    result:"Spannungsschwelle von 1,0 mV optimal zur LVA-Definition (ROC-AUC 0,735). LVA-Fläche ≥11,6% prädikte Vorhofflimmernrezidiv. Freiheit von Arrhythmien nach 12 Monaten 84,6% unter dem LVA-Schwellenwert versus 52,9% über dem Schwellenwert. LVA war stärkster Rezidivprädiktor in Multivarianzanalyse.",
+    transfer:"Neue Ablationskatheter-Technologie; europäische und nordamerikanische Zentren, Ergebnis auf spezialisierte Zentren anwendbar."
+  },
+  {
+    journal:"Eur Heart J Cardiovasc Imaging", year:"2026", pmid:"43114854",
+    author:"Sandor A et al.", pubdate:"01.12.2026",
+    added:"01.12.2026",
+    title:"Myokardblutungen beim akuten Herzinfarkt zeigen tageszeitliche Muster",
+    sum:"Die Studie untersuchte mittels Magnetresonanzbildgebung, ob Zeitpunkt und Schweregrad von Myokardblutungen nach ST-Hebungsinfarkt tageszeitlichen Schwankungen unterliegen.",
+    result:"Österreichische Registeranalyse bei 213 Patienten zeigt: Intramyokardiale Blutungen folgen zirkadianen Rhythmen mit Variationen je nach Tageszeit des Infarktereignisses, was die myokardiale Reperfusionsverletzung beeinflusst und prognostische Implikationen hat.",
+    transfer:"Österreichische Universitätsdaten, europäisches Versicherungssystem, direktübertragbar auf deutsche Versorgung"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "30.11.2026";
+const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#kardio";
 const RADAR_EIGENES = 13;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-11", "2027-01-07", "2027-01-07", "2027-01-25", "2027-02-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2026-12-02", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-02-26"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "02.12.2026";
+const ZUL_STAND = "03.12.2026";
 const ZUL_EIGENE = 15;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 3;
