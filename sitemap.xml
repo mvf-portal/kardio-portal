@@ -1,11 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kardio.m-vf.de/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://kardio.m-vf.de/studie/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://kardio.m-vf.de/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://kardio.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://kardio.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://kardio.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://kardio.m-vf.de/studie/43131110/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/43131108/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/43130531/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/43130528/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/43130462/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://kardio.m-vf.de/studie/43126528/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://kardio.m-vf.de/studie/43119264/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://kardio.m-vf.de/studie/43119086/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://kardio.m-vf.de/studie/43114854/</loc><lastmod>2026-12-03</lastmod></url>
