@@ -2402,62 +2402,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur Heart J", year:"2026", pmid:"43131110",
-    author:"Maggioni AP et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Drei Jahrzehnte Herzinsuffizienz-Trends: ältere Patienten, niedrigere Sterblichkeit",
-    sum:"Italienische Registerstudie mit 37.523 Patienten (1995–2025), stratifiziert in drei Epochen, verglich klinische Charakteristika, Therapien und Outcomes mit adjustierten Trend-Analysen.",
-    result:"HF-Population wurde älter, Adipositas und Diabetes verdoppelten sich. Trotz höherer Baseline-Komplexität sank Kardiovaskulärtod um 2,42% pro Jahr (p&lt;0,001) und Gesamt-Mortalität um 1,23% pro Jahr (p&lt;0,001). HF-Hospitalisierungen sanken um 1,91% jährlich, Nicht-HF-Hospitalisierungen stiegen aber um 0,73% (p=0,003).",
-    transfer:"Italien, direktes Strukturmerkmal europäischer Versorgung mit Leitlinien-Adoption; Trends vergleichbar mit deutschem System."
+    journal:"Europace", year:"2026", pmid:"43134158",
+    author:"Gunawardene MA et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"Lebensstil und Risikofaktormanagement senken Vorhofflimmern um 15–34 %",
+    sum:"Metaanalyse von 61 randomisierten Studien (153.210 Patienten) zur Wirkung von Lebensstil- und Risikofaktormanagement (Behandlung von Herzinsuffizienz, Hypertonie, Übergewicht, Schlafapnoe, Rauchen, Alkohol, Diabetes, sportliche Aktivität) auf neu aufgetretenes oder rezidivierendes Vorhofflimmern.",
+    result:"In der Primärprävention reduzierte das Management neues Vorhofflimmern um 15 % (HR 0,85; 95%-KI 0,77–0,94), angetrieben durch pharmakologische Behandlung von Herzinsuffizienz und Hypertonie. In der Sekundärprävention sank die AF-Rezidivrate ohne Ablation um 16 % (HR 0,84; 95%-KI 0,73–0,96) und mit zusätzlichem Management nach Ablation um 34 % (HR 0,66; 95%-KI 0,59–0,75). Schlaganfall oder TIA waren nicht beeinflusst.",
+    transfer:"Europäische Leitlinie, mehrheitlich europäische und deutsche Studienzentren."
   },
   {
-    journal:"Eur Heart J", year:"2026", pmid:"43131108",
-    author:"Ladouceur M et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Herzinsuffizienz bei angeborenem Herzfehler: Früher Auftritt, höhere Spät-Mortalität",
-    sum:"Französische Kohorten-Studie aus Hospitalisierungsdaten (2016–2022) mit 2.637 Patienten mit angeborenem Herzfehler (ACHD) und HF-Hospitalisierung, Nachverfolgung bis Dezember 2025.",
-    result:"ACHD-HF trat früher auf als nicht-ACHD-HF (Median 52 vs. 69 Jahre, p&lt;0,001). In-Hospital-Mortalität 25,8%, Alter 61 Jahre. Nach 3 Monaten überstieg Mortalität nicht-ACHD-HF-Patienten (stratifiziert log-rank p&lt;0,001). Spezialisierte ACHD-Versorgung reduzierte 1-Jahres-Mortalität (adjustierte OR 0,69, 95%-KI 0,55–0,86).",
-    transfer:"Frankreich, vergleichbare Datenqualität; Spezialisierungs-Effekt relevant für deutsche ACHD-Netzwerke."
+    journal:"ESC Heart Fail", year:"2026", pmid:"43136005",
+    author:"Coombs S et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"Dapagliflozin bei HFrEF: Langzeit-Adhärenz 91–96 %, Symptomstabilität in der Praxis",
+    sum:"Multinationale prospektive Beobachtungsstudie (EVOLUTION HF) in Zentral-/Osteuropa, Italien, Portugal und Großbritannien zu Therapiepersistenz, Nebenwirkungen und patientenberichteten Outcomes (KCCQ, Medikamentenadhärenz, Arbeitsproduktivität) unter Dapagliflozin bei HFrEF über 12 Monate.",
+    result:"Bei 1.671 Patienten lag die Abbruchrate nach 12 Monaten bei 3,9–8,9 %, bei hoher selbstberichteter Adhärenz (MARS-5). Nebenwirkungen waren Grund für 61–100 % der Abbrüche. In Italien, Portugal und UK berichteten 39–55 % verbesserte oder 27–32 % stabile KCCQ-Gesamtscores; Arbeitsunfähigkeit sank in Portugal von 40 auf 20 %, in UK von 40 auf 30 %.",
+    transfer:"Realdaten aus europäischen Gesundheitssystemen, direkt übertragbar auf deutsche Versorgung."
   },
   {
-    journal:"Eur Heart J Cardiovasc Imaging", year:"2026", pmid:"43130462",
-    author:"Meucci MC et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Reduzierte kardiale Leistung prognostiziert Tod bei ATTR-Kardiomyopathie",
-    sum:"Multizentrische Kohort (495 Patienten mit ATTR-CM, wild-type 76%, hereditär 24%) aus 2015–2024, Median-Nachverfolgung 20 Monate, untersuchte cardiac power output (CPO) als Mortalitätsprädiktor mit multivariablen Modellen.",
-    result:"202 Patienten (41%) mit reduziertem CPO (&lt;0,32 W/100g). Reduzi erter CPO assoziiert mit 32,9% vs. 74,2% 4-Jahres-Überleben (p&lt;0,001). Adjustiertes Hazard Ratio 2,914 (95%-KI 1,673–5,073, p&lt;0,001). CPO zeigte inkrementellen prognostischen Wert über etablierte Marker und Schlagvolumen-Index.",
-    transfer:"Europäische und internationale Kohort (Italien, Niederlande, Belgien, Frankreich, Rumänien); CPO-Messung in Routine-Echokardiographie implementierbar."
+    journal:"ESC Heart Fail", year:"2026", pmid:"43136002",
+    author:"Jundi I et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"GLP-1-Agonisten bei adipositasassoziierter HFmrEF/HFpEF: Hoffnung auf Morbidität, Mortalität noch unklar",
+    sum:"Metaanalyse randomisierter placebokontrollierter Studien (SUMMIT, SELECT-HF-Kohorte) zu GLP-1- und dualen GIP/GLP-1-Agonisten bei adipositasassoziierter HFmrEF/HFpEF auf kardiovaskuläre Todesfälle und Hospitalisierungen sowie Funktionsendpunkte.",
+    result:"Zwei Datensätze (n=3.004): gepoolte HR für kardiovaskulären Tod oder Verschlechterung der HF 0,69 (95%-KI 0,53–0,91; p=0,008), bei Hartung-Knapp-Anpassung auf 0,21–2,29 (p=0,16) verbreitert – Signal beruht auf Morbidität, nicht Mortalität. KCCQ-CSS +7,4 Punkte (95%-KI 5,5–9,3), 6-Minuten-Gehstrecke +17,6 m (95%-KI 11,9–23,3), hsCRP-Ratio 0,64 (95%-KI 0,58–0,71). GRADE-Gewissheit niedrig für Composite, moderat für Funktionsergebnisse.",
+    transfer:"Kleine Studienzahl, niedrige Gewissheit; Mortalitätsstudien erforderlich vor Versorgungsintegration."
   },
   {
-    journal:"BMJ", year:"2026", pmid:"43126528",
-    author:"Nes BM et al.", pubdate:"02.12.2026",
+    journal:"Heart Rhythm", year:"2026", pmid:"43132205",
+    author:"Tilz RR et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Gepulste Feldablation bei Vorhofflimmern: doppeltes Sterberisiko durch Arrhythmien",
+    sum:"Analyse der FDA-MAUDE-Datenbank zu tödlichen Komplikationen nach Katheterablation bei Vorhofflimmern (2014–2025), Vergleich zwischen gepulster Feldablation (PFA), Radiofrequenz und Kryothermie, geschätzt auf Basis bekannter Verfahrenszahlen.",
+    result:"Von 287 tödlichen Fällen nach PFA-Einführung (2021) entfielen 38,0 % auf PFA, 36,6 % auf Radiofrequenz, 25,4 % auf Kryoablation. Die geschätzte Mortalitätsrate pro 100.000 Verfahren betrug 0,0085 % (Kryoballoon) versus 0,0174 % (PFA). Arrhythmische Todesfälle waren nach PFA 9,77-mal häufiger als nach anderen Verfahren (95%-KI 3,60–26,50). Herzperikardtamponade war die Haupttodesursache nach thermischen Verfahren (38–41 %), Arrhythmien nach PFA (32,4 %).",
+    transfer:"Deutsche und europäische Kliniken an der Datenerhebung beteiligt; Sicherheitsvergleich ist weltweit übertragbar."
+  },
+  {
+    journal:"Int J Cardiol", year:"2026", pmid:"43132321",
+    author:"Liu J et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Körperliche Aktivität senkt Mortalität bei Vorhofflimmern um 44 %, Stroke/HF-Risiko ungeklärt",
+    sum:"Metaanalyse von 7 Kohortenstudien (62.141 Patienten mit Vorhofflimmern) zum Zusammenhang zwischen höherer habitueller körperlicher Aktivität und Sterblichkeit, Schlaganfall, Herzinsuffizienz und Blutungen.",
+    result:"Höhere körperliche Aktivität war mit niedrigerer Gesamtmortalität assoziiert (HR 0,56; 95%-KI 0,49–0,64; I²=40,25 %). Kardiovaskuläre Mortalität war richtungsgerecht, aber heterogen und ungenau (HR 0,61; 95%-KI 0,37–1,01; I²=90,73 %). Schlaganfall (HR 0,87; 95%-KI 0,63–1,20), Herzinsuffizienz (HR 0,82; 95%-KI 0,61–1,10) und schwere Blutungen (HR 0,81; 95%-KI 0,67–0,98) waren günstig, aber wenig präzise. MACCE senkte sich (HR 0,78; 95%-KI 0,64–0,95).",
+    transfer:"Beobachtungsdaten; Reverse Causality möglich (Symptomlast, Morbidität bestimmt Aktivität)."
+  },
+  {
+    journal:"Int J Cardiol", year:"2026", pmid:"43132320",
+    author:"Hazique M et al.", pubdate:"03.12.2026",
+    added:"03.12.2026",
+    title:"Transthyretin-gerichtete Therapie senkt Mortalität bei ATTR-CM um 28 %",
+    sum:"Metaanalyse von 5 Phase-III-Studien (3.497 Patienten, 717 Todesfälle) zu TTR-gerichteten Therapien (Stabilisatoren, Silencer) bei Transthyretin-Amyloid-Kardiomyopathie (ATTR-CM) auf Gesamtmortalität und funktionelle Endpunkte.",
+    result:"Gesamtmortalität reduziert: gepoolte HR 0,72 (95%-KI 0,62–0,84; I²=0 %; Vorhersageintervall 0,57–0,92). NT-proBNP, 6-Minuten-Gehstrecke und KCCQ-Gesamtscore verbessert; schwerwiegende Nebenwirkungen nicht erhöht. Kein Mortalitätsunterschied zwischen Mechanismusklassen (p=0,92), aber funktionelle Endpunkte schienen Stabilisatoren zu begünstigen – Unterschiede könnten aber zwischen Studien liegen.",
+    transfer:"Internationale RCTs, europäische und US-amerikanische Zentren; Verfahren in Deutschland verfügbar."
+  },
+  {
+    journal:"Herz", year:"2026", pmid:"43126929",
+    author:"Soltani S et al.", pubdate:"02.12.2026",
     added:"02.12.2026",
-    title:"Langfristiges Ausdauertraining reduziert Vorhofflimmern-Last um ein Drittel",
-    sum:"Norwegische RCT mit 295 Patienten mit paroxysmalen oder persistierenden Vorhofflimmern, die weniger als empfohlene Trainingsmengen absolvierten, verglichen 12 Monate kombiniertes betreutes und eHealth-basiertes Training gegen Standardbehandlung.",
-    result:"Trainingsgruppe senkte totale Vorhofflimmern-Last auf 3,9% gegenüber 7,1% in Kontrolle (adjustierte Differenz −3,4 Prozentpunkte, 95%-KI 0,6–6,2, p=0,016). Spitzenoxygen-Aufnahme stieg im Training um 2,1 ml/kg/min (95%-KI 1,2–2,9, p&lt;0,001). Lebensqualität verbesserte sich in beiden Gruppen ohne signifikanten Unterschied.",
-    transfer:"Norwegen, vergleichbares Versicherungssystem; Effekt auf Arrhythmielast klinisch relevant für strukturierte Rehabilitation."
-  },
-  {
-    journal:"JACC Heart Fail", year:"2026", pmid:"43130531",
-    author:"Kim JS et al.", pubdate:"01.12.2026",
-    added:"03.12.2026",
-    title:"HFrEF-Sterblichkeit sinkt, HFpEF-Sterblichkeit steigt über zwei Dekaden",
-    sum:"Systematische Übersicht mit Meta-Regression von 23 randomisierten HF-Studien (97.113 Patienten, 1995–2024), analysierte zeitliche Trends in Gesamt-, kardiovaskulärer und nicht-kardiovaskulärer Mortalität.",
-    result:"HFrEF (n=16 Studien): Gesamt-Mortalität sank um 1,07 pro 100 Patientenjahre pro Dekade (p&lt;0,001), kardiovaskulärer Tod um 1,14 (p&lt;0,001), nicht-kardiovaskulärer stabil (+0,06, p=0,687). HFpEF (n=7 Studien): Gesamt-Mortalität stieg um 0,92 pro Dekade (p&lt;0,001), kardiovaskulär unverändert (−0,05, p=0,701), nicht-kardiovaskulär +0,97 (p&lt;0,001).",
-    transfer:"Metaanalyse; globale Trends zeigen Verschiebung zu nicht-kardialen Komorbiditäten besonders bei HFpEF, strukturelles Problem in allen Ländern."
-  },
-  {
-    journal:"J Am Coll Cardiol", year:"2026", pmid:"43130528",
-    author:"Généreux P et al.", pubdate:"01.11.2026",
-    added:"03.12.2026",
-    title:"Moderate Aortenstenose mit Risikofaktoren verdreifacht Mortalität",
-    sum:"US-Registerstudie (egnite, 48 Institutionen) mit 53.994 Patienten mit moderater oder schwerer Aortenstenose, identifizierte PROGRESS-Risikofaktoren, verglich 2-Jahres-Outcomes mit Kaplan-Meier- und Aalen-Johansen-Methoden.",
-    result:"Von 35.343 mit moderater Stenose hatten 78,7% mindestens einen Risikofaktor. 2-Jahres-Sterblichkeit: moderate ohne Risiko 9,0%, moderate mit Risiko 20,1%, schwer 23,5% (p&lt;0,0001). HF-Hospitalisierung: 21,9% vs. 44,6% vs. 54,8%. Progression zu schwerer Stenose ähnlich (28,2% vs. 26,3%).",
-    transfer:"USA; Risiko-Stratifizierung auch für deutsche Leitlinien relevant; Versorgungseffekt auf Hospitalisierung übertragbar."
+    title:"ESC-Herzinsuffizienz-Leitlinie 2026: MRA jetzt Klasse I, Digitalis IIa bei HFrEF",
+    sum:"Zusammenfassung der aktualisierten ESC-Leitlinie 2026 zur Herzinsuffizienz mit neuer Nomenklatur (HFrEF LVEF &lt;50 %, HFpEF LVEF ≥50 %, HFmrEF gestrichen) und geänderter Empfehlung für Mineralokortikoidrezeptorantagonisten und Digitalis.",
+    result:"Mineralokortikoidrezeptorantagonisten erhalten generelle Klasse-I-Empfehlung unabhängig von LVEF (bisher nur selektiv). SGLT2-Inhibitoren bleiben Klasse I unabhängig von LVEF. Digitalis für HFrEF (EF &lt;40 %) aufgewertet auf Klasse IIa (basierend auf DIGIT-HF-Studie). HFmrEF-Kategorie vollständig aus Leitlinien entfernt.",
+    transfer:"Deutsche Herzzentren und Klinika orientieren sich an ESC-Leitlinien; unmittelbare Auswirkung auf DMP-KHK und Verordnungsfähigkeit."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2491,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"Mikrostromtherapie bei Herzinsuffizienz: Berlin Heals startet C-MIC IV", datum:"2026-11-19", url:"https://www.monitor-versorgungsforschung.de/news/mikrostromtherapie-bei-herzinsuffizienz-berlin-heals-startet-c-mic-iv/"},
   {titel:"Nordic Bioscience: Endotrophin-Forschungstest auf Roche-Plattform", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/nordic-bioscience-endotrophin-forschungstest-auf-roche-plattform/"},
@@ -2493,6 +2502,7 @@ const NEWS = [
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
   {titel:"Kardiologie am RHÖN-KLINIKUM Campus Bad Neustadt / Klinische Expertise und wissenschaftliches Engagement aus den eigenen Reihen", datum:"2026-12-03", url:"https://www.presseportal.de/pm/109212/6403075", quelle:"presseportal.de"},
+  {titel:"Deutsche Hochdruckliga e.V. würdigt herausragende Verdienste in Forschung und Behandlung von Bluthochdruck", datum:"2026-12-02", url:"http://idw-online.de/de/news881892", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
