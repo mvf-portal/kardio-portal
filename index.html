@@ -2402,18 +2402,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "7. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "7. Dez. 2026, 05:25 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Europace", year:"2026", pmid:"43142683",
-    author:"Saeidifard F et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Längere Verzögerung bis Ablation bei Vorhofflimmern mit mehr Rezidiven und Schlaganfällen verknüpft",
-    sum:"Metaanalyse von 41 Studien mit 78.880 Patienten zur Frage, ob die Zeit zwischen AF-Diagnose und Katheterablation die Outcomes beeinflusst.",
-    result:"Längere Diagnose-zu-Ablation-Zeit (DAT) war über alle Schwellen hinweg mit höherer AF-/ATA-Rezidiv-Rate assoziiert: &gt;6 Monate vs. ≤6 Monate HR 1,63 (95%-KI 1,22–2,17); &gt;1 Jahr vs. ≤1 Jahr HR 1,46 (1,33–1,61). Länger verzögerte DAT erhöhte auch All-cause-Mortalität, Schlaganfallrisiko, HF-Hospitalisierung und kardiovaskuläre Hospitalisierung signifikant.",
-    transfer:"Europäische Registerdaten, für deutsches Versorgungssystem relevant hinsichtlich Ablationsindikation und Timing"
-  },
   {
     journal:"ESC Heart Fail", year:"2026", pmid:"43142697",
     author:"Kleeberger JA", pubdate:"05.12.2026",
@@ -2424,13 +2415,13 @@ const STUDIES = [
     transfer:"Deutschland, Österreich, Schweiz, Spanien – direkt anwendbar auf Versorgungsstrukturen"
   },
   {
-    journal:"Open Heart", year:"2026", pmid:"43139428",
-    author:"Lobo A et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"CT-Extrazellularvolumen sagt Sterblichkeit und Klinikeinweisung bei Aortenstenose voraus",
-    sum:"Prospektive Studie zur Frage, ob die mit Dual-energy-CT gemessene Myokard-Extrazellularvolumen (ECV) bei schwerer Aortenstenose den klinischen Ausgang prognostiziert.",
-    result:"Höheres ECV war unabhängig assoziiert mit erhöhtem Risiko für All-cause-Tod und klinische Verschlechterung; das ECV hatte prädiktiven Wert zusätzlich zu etablierten Markern wie Echokardiographie-Parametern und NTproBNP.",
-    transfer:"Portugal, vergleichbares europäisches Gesundheitssystem; CT-Verfügbarkeit in Deutschland gegeben"
+    journal:"Europace", year:"2026", pmid:"43142683",
+    author:"Saeidifard F et al.", pubdate:"05.12.2026",
+    added:"05.12.2026",
+    title:"Längere Verzögerung bis Ablation bei Vorhofflimmern mit mehr Rezidiven und Schlaganfällen verknüpft",
+    sum:"Metaanalyse von 41 Studien mit 78.880 Patienten zur Frage, ob die Zeit zwischen AF-Diagnose und Katheterablation die Outcomes beeinflusst.",
+    result:"Längere Diagnose-zu-Ablation-Zeit (DAT) war über alle Schwellen hinweg mit höherer AF-/ATA-Rezidiv-Rate assoziiert: &gt;6 Monate vs. ≤6 Monate HR 1,63 (95%-KI 1,22–2,17); &gt;1 Jahr vs. ≤1 Jahr HR 1,46 (1,33–1,61). Länger verzögerte DAT erhöhte auch All-cause-Mortalität, Schlaganfallrisiko, HF-Hospitalisierung und kardiovaskuläre Hospitalisierung signifikant.",
+    transfer:"Europäische Registerdaten, für deutsches Versorgungssystem relevant hinsichtlich Ablationsindikation und Timing"
   },
   {
     journal:"Herz", year:"2026", pmid:"43139896",
@@ -2442,6 +2433,15 @@ const STUDIES = [
     transfer:"Deutsche Leitline, direkt für Praxen und Kliniken implementierbar"
   },
   {
+    journal:"Open Heart", year:"2026", pmid:"43139428",
+    author:"Lobo A et al.", pubdate:"04.12.2026",
+    added:"04.12.2026",
+    title:"CT-Extrazellularvolumen sagt Sterblichkeit und Klinikeinweisung bei Aortenstenose voraus",
+    sum:"Prospektive Studie zur Frage, ob die mit Dual-energy-CT gemessene Myokard-Extrazellularvolumen (ECV) bei schwerer Aortenstenose den klinischen Ausgang prognostiziert.",
+    result:"Höheres ECV war unabhängig assoziiert mit erhöhtem Risiko für All-cause-Tod und klinische Verschlechterung; das ECV hatte prädiktiven Wert zusätzlich zu etablierten Markern wie Echokardiographie-Parametern und NTproBNP.",
+    transfer:"Portugal, vergleichbares europäisches Gesundheitssystem; CT-Verfügbarkeit in Deutschland gegeben"
+  },
+  {
     journal:"Eur J Heart Fail", year:"2026", pmid:"43070429",
     author:"Elsanhoury A et al.", pubdate:"23.11.2026",
     added:"23.11.2026",
@@ -2450,20 +2450,29 @@ const STUDIES = [
     result:"Autoren diskutieren, dass Add-on-Studiendesigns bei TTR-ACM durch Unterschiede in Baseline-Therapien, Dosis-Titrationen und zeitlichen Effekten kompliziert sind; sie plädieren für explizite Stratifikation nach Baseline-Behandlung und längerfristige Outcomes, um echte inkrementelle Effekte zu messen.",
     transfer:"Deutsches Herzzentrum der Charité, Berlin; europäische Perspektive auf klinische Studienmethodik"
   },
+  {
+    journal:"J Am Heart Assoc", year:"2026", pmid:"43126847",
+    author:"Yamamoto M et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Reduzierte Auswurffraktion erhöht Blutungs- und Sterblichkeitsrisiko nach LAA-Verschluss",
+    sum:"Retrospektive Analyse von 2064 Patienten mit Vorhofflimmern und linkem Vorhofohrverschluss (LAAC) nach Ejektionsfraktion stratifiziert, um Langzeitergebnisse zu vergleichen.",
+    result:"Patienten mit LVEF &lt;40% (131 Patienten, 6,3%) zeigten eine niedrigere prozedurale Erfolgsrate (90,8% vs. 96,0%, p=0,009), mehr In-Spital-Blutungen (4,6% vs. 1,2%, p=0,001) und während Follow-up höhere Sterblichkeit und Herzinsuffizienz-Hospitalisierungen. Jede 10%-Erhöhung der LVEF war unabhängig assoziiert mit niedrigerem Sterblichkeitsrisiko (p=0,011) und weniger HF-Hospitalisierungen (p=0,005).",
+    transfer:"Japanische Multicenterstudie, Verfahren auch in Deutschland verfügbar und angewandt"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "03.12.2026";
+const RADAR_STAND = "07.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#kardio";
 const RADAR_EIGENES = 13;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-05-07", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-07"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "06.12.2026";
+const ZUL_STAND = "07.12.2026";
 const ZUL_EIGENE = 15;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 3;
