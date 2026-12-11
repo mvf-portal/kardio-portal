@@ -1,35 +1,34 @@
 {
  "hub": "Knowledge-Hub Kardiologie",
  "domain": "kardio.m-vf.de",
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "stand": "terminiert",
- "titel": "MVF Kardiologie-Newsletter 10.12.2026",
- "betreff": "Neueste Studien - Kardiologie – 10. Dezember 2026",
- "anzahl": 7,
+ "titel": "MVF Kardiologie-Newsletter 11.12.2026",
+ "betreff": "Neueste Studien - Kardiologie – 11. Dezember 2026",
+ "anzahl": 6,
  "pmids": [
-  "43159099",
-  "43158263",
-  "43154690",
-  "43154285",
-  "43153417",
-  "43152266",
-  "43152264"
+  "43165637",
+  "43154337",
+  "43143158",
+  "43139313",
+  "43134131",
+  "43134060"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100487",
- "termin_utc": "2026-12-10T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100520",
+ "termin_utc": "2026-12-11T09:00:00+00:00",
  "empfaenger": 4,
  "listengroesse": 5841,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 135,
-  "pool": 43,
-  "gewaehlt": 7,
-  "neu": 7
+  "bekannt": 138,
+  "pool": 42,
+  "gewaehlt": 6,
+  "neu": 6
  },
  "rubriken": {
-  "news": "17972edb82a5b836",
+  "news": "043e13143c97d0bb",
   "radar": "87e6f5788456346b",
   "zulassungen": "13d90e188f234ec6"
  }
