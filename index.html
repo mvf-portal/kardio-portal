@@ -2402,71 +2402,53 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 02:31 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Int J Cardiol", year:"2026", pmid:"43180132",
-    author:"Kang K et al.", pubdate:"12.12.2026",
-    added:"12.12.2026",
-    title:"Lysetherapie mit geplanter Angiographie gleichwertig zu Primär-PCI bei STEMI",
-    sum:"Metaanalyse von 9 Kohortenstudien mit 7250 STEMI-Patienten aus Ländern mittleren Einkommens, die eine pharmako-invasive Strategie (frühe Fibrinolyse plus geplante Angiographie) mit Primär-PCI verglichen.",
-    result:"Nach 30 Tagen: kein signifikanter Unterschied in Gesamtsterblichkeit (RR 1,08; 95% KI 0,65–1,81), Reinfarkt (RR 2,86; 95% KI 0,47–17,32), Blutung (RR 1,14; 95% KI 0,60–2,18) oder MACE (RR 0,87; 95% KI 0,47–1,62). Schlaganfall zeigte einen nicht-signifikanten Trend für Primär-PCI (RR 0,19; 95% KI 0,03–1,08). Die Evidenzqualität war sehr niedrig. Bei zeitlich nicht durchführbarer Primär-PCI ist die pharmako-invasive Strategie in organisierten invasiven Pfaden eine vertretbare Alternative.",
-    transfer:"Länder mit mittlerem Einkommen; begrenzte Übertragbarkeit auf deutsches DMP-KHK-System mit Chest-Pain-Units."
+    journal:"Circulation", year:"2026", pmid:"43186066",
+    author:"Butler J et al.", pubdate:"15.12.2026",
+    added:"14.12.2026",
+    title:"Ambulante Diuretikaeskalation als Studienendpunkt in Herzinsuffizienz-Trials",
+    sum:"Positionspapier der US-FDA zur Bewertung der ambulanten Diuretikaeskalation (ODI) als potentieller Studienendpunkt in Herzinsuffizienzstudien, basierend auf Auswertung von Post-hoc-Daten und registrierten Beobachtungsstudien.",
+    result:"ODI ist prognostisch mit Herzinsuffizienz-Hospitalisierung und kardiovaskulärer Sterblichkeit assoziiert, tritt früher und häufiger auf als Hospitalisierungen und ist in verschiedenen Versorgungssettings identifizierbar. In Post-hoc-Analysen veränderte ODI-Einschluss die Effektschätzer nicht wesentlich. Jedoch: ODI lacks standardisierte Operationalisierung, zeigt klinisch heterogene Szenarien und ist anfällig für Ascertainment Bias. Bislang keine regulatorische Zulassung auf Basis von ODI-Composite-Endpunkten.",
+    transfer:"USA-FDA-Perspektive, international anwendbar für Studiendesign"
   },
   {
-    journal:"Int J Cardiol", year:"2026", pmid:"43180133",
-    author:"Guo W et al.", pubdate:"12.12.2026",
-    added:"12.12.2026",
-    title:"Erholungsmuster bei HFimpEF sagt Rezidiv-Dekompensation voraus",
-    sum:"Retrospektive Studie mit 219 Patienten, die von HFrEF zu HFimpEF (Heart Failure with improved Ejection Fraction) übergegangen waren; die Studie prüfte, ob der Grad der Erholung beim ersten Erreichen von HFimpEF-Kriterien das Risiko für nachfolgende Verschlechterung vorhersagt.",
-    result:"Patienten mit LVEF-Normalisierung (≥50%) zeigten 7,7% Herzinsuffizienz-Verschlechterung, partielle LVEF-Erholung (&gt;40–&lt;50%) mit LVEDD-Reduktion ≥10% 11,8%, partielle Erholung mit LVEDD-Reduktion &lt;10% aber 32,6%. Raten für rekurrenten LVEF-Rückfall auf ≤40% und Kompositendpunkte stiegen schrittweise; mehr spätes Gadolinium-Enhancement in der Cardiac Magnetic Resonance war mit höheren Ereignisraten assoziiert. Der Erholungsstatus bei Erstdiagnose HFimpEF identifiziert eine fragile Subgruppe mit hohem Progressionsrisiko.",
-    transfer:"China (Single-Center-Daten), Prinzipien auf vergleichbare Systeme übertragbar."
+    journal:"Clin Res Cardiol", year:"2026", pmid:"43184745",
+    author:"Hillmann HAK et al.", pubdate:"14.12.2026",
+    added:"14.12.2026",
+    title:"Mobiles 6-Kanal-EKG in der Früphase der peripartalen Kardiomyopathie",
+    sum:"Prospektive deutsche Machbarkeitsstudie bei 12 Patientinnen mit neu diagnostizierter peripartaler Kardiomyopathie (PPCM), die ein tragbares 6-Kanal-EKG-Gerät erhielten und 457 Aufzeichnungen innerhalb der ersten 3 Monate nach Diagnose erstellten.",
+    result:"Repolarisationsstörungen traten häufig auf: T-Wellennegativisierungen bei 8 Patientinnen (66,7%), ST-Streckensenkung bei 6 (50%). Ventrikuläre Arrhythmien bei 5 (41,7%). Mediane Herzfrequenz sank von 69 auf 65 bpm (p=0,043). QTc-Zeit verkürzte sich von 464 ms auf 428 ms (p=0,043). Adhärenz 97%. Das Monitoring ermöglichte Detektion und zeitliche Verfolgung früher EKG-Abnormitäten.",
+    transfer:"Deutsche Studie, Hannover, Versorgungsrelevanz für PPCM-Überwachung"
   },
   {
-    journal:"Am J Cardiol", year:"2026", pmid:"43180021",
-    author:"Maron MS et al.", pubdate:"12.12.2026",
-    added:"12.12.2026",
-    title:"Aficamten-Unterbrechung bei obstruktiver HCM gut toleriert, Effekt nach Wiederbeginn erhalten",
-    sum:"Kombinierte Analyse von SEQUOIA-HCM und FOREST-HCM zu Sicherheit und Wirksamkeit bei Unterbrechung und Neustart des kardialen Myosin-Inhibitors Aficamten bei symptomatischer obstruktiver HCM (oHCM).",
-    result:"Bei 282 Patienten (142 Aficamten/140 Placebo) nach 4-wöchiger Auswaschphase waren Ruhe-Gradient (p=0,6) und Valsalva-Gradient (p=0,08) sowie NYHA-Klasse (p=0,5) ähnlich wie zu Baseline. Bei Aficamten-Patienten in Woche 28 waren KCCQ-CSS niedriger (72 vs. 76; p=0,005) und NT-proBNP höher (837 vs. 735 ng/L; p=0,017). Nur 5 (3,5%) Aficamten- vs. 2 (1,4%) Placebo-Patienten zeigten Rebound-Phänomen (p=0,3). Nach Wiederbeginn erneute Verbesserungen wie vor Unterbrechung. Bei Unterbrechung 3 kardiale Ereignisse mit Aficamten, aber insgesamt gute Tolerabilität ohne erhöhte kurzfristige kardiovaskuläre Risiken.",
-    transfer:"USA/Italien (multizentrische Studie); Registerzulassung in EU unter Beobachtung."
+    journal:"Circulation", year:"2026", pmid:"43186068",
+    author:"Ommen SR et al.", pubdate:"14.12.2026",
+    added:"14.12.2026",
+    title:"AHA/ACC-Leitlinie 2026: Hypertrophe Kardiomyopathie – Management aktualisiert",
+    sum:"Aktualisierte internationale Leitlinie für Management der hypertrophen Kardiomyopathie (HCM) mit Literaturrecherche bis Mai 2023, ersetzt die 2020er-Fassung und berücksichtigt neue Evidenz zu Diagnostik, Stratifikation und Therapie.",
+    result:"Leitlinie bietet systematisch aktualisierte Empfehlungen ohne einzelne numerische Effekte in diesem Abstract; die Struktur adressiert HCM als häufige genetische Herzerkrankung weltweit mit Fokus auf Risikostratifikation und individualisierte Behandlung. Leitlinien-Methodik: umfassende PubMed/EMBASE-Suche, Evidenztabellen, standardisierte Bewertung.",
+    transfer:"USA-Standard, international anerkannt, europäische Versorgung orientiert sich daran"
   },
   {
-    journal:"Am J Cardiol", year:"2026", pmid:"43166782",
-    author:"Kisanuki H et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"GDMT-Implementierung bei älteren Herzinsuffizienz-Patienten senkt Sterblichkeit",
-    sum:"Die Studie untersuchte an 1620 Patienten mit Herzinsuffizienz (HFrEF/HFmrEF), ob die Umsetzung von leitliniengerechter medikamentöser Therapie (GDMT) bei Patienten ab 80 Jahren ähnlich prognostisch wirksam ist wie bei jüngeren Patienten.",
-    result:"Patienten ≥80 Jahre hatten niedrigere GDMT-Scores (4,6 vs. 5,9; p&lt;0,001). Jede Erhöhung um 1 Punkt des GDMT-Scores war bei &lt;80 Jahren mit adjustiertem Hazard Ratio 0,91 (95% KI 0,87–0,96; p&lt;0,001) und bei ≥80 Jahren mit aHR 0,93 (95% KI 0,87–0,98; p=0,012) für die Kompositendpunkte (Tod oder HF-Rehospitalisierung) assoziiert. Eine höhere GDMT war auch bei beiden Altersgruppen mit niedrigerer kardiovaskulärer Mortalität verbunden (aHR 0,80 bzw. 0,77). Das Ergebnis zeigt, dass ältere Patienten von einer vollständigeren GDMT-Umsetzung gleichermaßen profitieren wie jüngere.",
-    transfer:"Japan (Klinik-Registry), aber Prinzip der GDMT ist in Deutschland identisch."
+    journal:"Open Heart", year:"2026", pmid:"43172876",
+    author:"Balčiūnaitė G et al.", pubdate:"11.12.2026",
+    added:"11.12.2026",
+    title:"Nach Aortenklappenersatz: Rückbildung der Herzmuskelvergrößerung und Faserung",
+    sum:"Prospektive Studie mit Herzmagnetresonanz bei 75 Patienten mit symptomatischer Aortenstenose vor und 1 Jahr nach chirurgischem Klappenersatz zur Charakterisierung struktureller Myokardveränderungen.",
+    result:"Nach Operation sank die indexierte linksventrikuläre Masse um 34% (von 98,3±32,6 auf 64,8±14,3 g/m², p&lt;0,001), die native T1-Zeit fiel signifikant von 957 ms auf 934,5 ms (p&lt;0,001) – ein Rückgang diffuser Myokardfibrose. Die extrazellulär-volumetrische Fraktion stieg von 23,0% auf 24,6% (p=0,008). Höhere Ausgangsmassse prädizierten &gt;15% Massereduktion (OR 0,92, 95% CI 0,87–0,97; p=0,003).",
+    transfer:"Litauen, europäischer Standard-CMR-Protokoll, vergleichbare Patientenpopulation"
   },
   {
-    journal:"JACC Heart Fail", year:"2026", pmid:"43179278",
-    author:"Garred CH et al.", pubdate:"10.12.2026",
-    added:"12.12.2026",
-    title:"Herzinsuffizienz-Hospitalisierungen in Dänemark über 25 Jahre dokumentiert",
-    sum:"Langzeit-Kohortenstudie aus Dänemark mit Verfolgung von Herzinsuffizienz-Hospitalisierungen (fatal und nicht-fatal) über 25 Jahre.",
-    result:"Das Abstract enthält keine Ergebnisse, nur die Ankündigung der Studie und wird daher ausgeschlossen.",
-    transfer:"Skandinavische Daten, relevant für europäische Vergleiche."
-  },
-  {
-    journal:"Am J Cardiol", year:"2026", pmid:"43166781",
-    author:"Gabr EM et al.", pubdate:"10.12.2026",
-    added:"10.12.2026",
-    title:"Drug-Coated Balloon und Drug-Eluting Stent in de-novo-KHK gleichwertig, weniger Blutung mit DCB",
-    sum:"Metaanalyse von 9 randomisierten Studien mit 7405 Patienten zur Vergleich von Drug-Coated-Balloon-(DCB)-basierter gegenüber Drug-Eluting-Stent-(DES)-basierter Revaskularisierung in der de-novo-KHK über median 24,9 Monate Follow-up.",
-    result:"Kein Unterschied im device-orientierten Composite Endpoint (DOCE; RR 1,12; 95% KI 0,84–1,50). Keine signifikanten Unterschiede in Gesamtsterblichkeit (RR 1,05; 95% KI 0,81–1,37), kardiovaskulärer Mortalität (RR 1,06; 95% KI 0,75–1,49), Myokardinfarkt (RR 0,91; 95% KI 0,70–1,18), Thrombus (RR 0,50; 95% KI 0,21–1,22) oder Target-Lesion-Revaskularisierung (RR 1,30; 95% KI 0,59–2,84). DCB assoziiert mit weniger Major Bleeding (RR 0,65; 95% KI 0,43–0,98). Sensitivitätsanalysen zeigten keine Unterschiede nach DCB-Typ, Gefäßdurchmesser oder Bailout-Stenting.",
-    transfer:"Global randomisierte Evidenz, unabhängig von Finanzierungssystem übertragbar."
-  },
-  {
-    journal:"Eur J Heart Fail", year:"2026", pmid:"43130359",
-    author:"Störk S et al.", pubdate:"03.12.2026",
-    added:"03.12.2026",
-    title:"Zeitpunkt der Druck-Monitoring beim Remote Monitoring de Cordis entscheidend",
-    sum:"Editoriales Kommentar zu Timing und Aussagekraft des Remote Monitoring der linksatrialen Drücke bei Herzinsuffizienz.",
-    result:"Diese Arbeit ist ein Editorial ohne eigene Ergebnisse und wird daher ausgeschlossen.",
-    transfer:"Editorial/Kommentar, nicht berücksichtigt."
+    journal:"Eur Heart J", year:"2026", pmid:"43168240",
+    author:"Raffo C et al.", pubdate:"11.12.2026",
+    added:"11.12.2026",
+    title:"Vorhofohrverschluss vs. Antikoagulation bei Vorhofflimmern: Indikationen und Outcomes",
+    sum:"Narratives Review zur klinischen Rolle des transkatheter Vorhofohrverschlusses (LAAC) versus oraler Antikoagulation in verschiedenen Szenarien der Vorhofflimmerbehandlung auf Basis von Leitlinien und randomisierter Evidenz.",
+    result:"Bei Patienten, die für Antikoagulation geeignet sind, zeigen gepoolte RCT-Daten vergleichbare Schlaganfall- und Blutungsraten zwischen LAAC und medikamentöser Therapie; LAAC hatte niedrigere Raten nicht-prozeduraler Blutungen, aber erhöhte ischämische Schlaganfallrate. Bei Kontraindikation zu Antikoagulation bleibt Evidenz limitiert. Verfahrensrisiko ist niedrig, aber prozedulale Komplikationen erfordern sorgfältige Patientenselektion.",
+    transfer:"Europäische Autoren und Leitlinien, international vergleichbare RCT-Standards"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2477,7 +2459,7 @@ const RADAR_STAND = "14.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#kardio";
 const RADAR_EIGENES = 13;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-03-10"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-03-10", "2027-02-03", "2027-02-03"], [], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2491,7 +2473,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "14.12.2026";
+const NEWS_STAND = "15.12.2026";
 const NEWS = [
   {titel:"Nierenfunktion im Alter: VDBD rät zu jährlicher Kontrolle von eGFR und UACR", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/nierenfunktion-im-alter-vdbd-raet-zu-jaehrlicher-kontrolle-von-egfr-und-uacr/"},
   {titel:"VDGH bei G-BA-Anhörung: Gesundheits-Check-up nach persönlichem Risiko", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/vdgh-bei-g-ba-anhoerung-gesundheits-check-up-nach-persoenlichem-risiko/"},
