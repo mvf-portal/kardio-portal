@@ -2402,9 +2402,18 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "15. Dez. 2026, 02:31 Uhr";
+const SNAP_DATE = "15. Dez. 2026, 05:25 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Circulation", year:"2026", pmid:"43186068",
+    author:"Ommen SR et al.", pubdate:"14.12.2026",
+    added:"14.12.2026",
+    title:"AHA/ACC-Leitlinie 2026: Hypertrophe Kardiomyopathie – Management aktualisiert",
+    sum:"Aktualisierte internationale Leitlinie für Management der hypertrophen Kardiomyopathie (HCM) mit Literaturrecherche bis Mai 2023, ersetzt die 2020er-Fassung und berücksichtigt neue Evidenz zu Diagnostik, Stratifikation und Therapie.",
+    result:"Leitlinie bietet systematisch aktualisierte Empfehlungen ohne einzelne numerische Effekte in diesem Abstract; die Struktur adressiert HCM als häufige genetische Herzerkrankung weltweit mit Fokus auf Risikostratifikation und individualisierte Behandlung. Leitlinien-Methodik: umfassende PubMed/EMBASE-Suche, Evidenztabellen, standardisierte Bewertung.",
+    transfer:"USA-Standard, international anerkannt, europäische Versorgung orientiert sich daran"
+  },
   {
     journal:"Circulation", year:"2026", pmid:"43186066",
     author:"Butler J et al.", pubdate:"15.12.2026",
@@ -2424,15 +2433,6 @@ const STUDIES = [
     transfer:"Deutsche Studie, Hannover, Versorgungsrelevanz für PPCM-Überwachung"
   },
   {
-    journal:"Circulation", year:"2026", pmid:"43186068",
-    author:"Ommen SR et al.", pubdate:"14.12.2026",
-    added:"14.12.2026",
-    title:"AHA/ACC-Leitlinie 2026: Hypertrophe Kardiomyopathie – Management aktualisiert",
-    sum:"Aktualisierte internationale Leitlinie für Management der hypertrophen Kardiomyopathie (HCM) mit Literaturrecherche bis Mai 2023, ersetzt die 2020er-Fassung und berücksichtigt neue Evidenz zu Diagnostik, Stratifikation und Therapie.",
-    result:"Leitlinie bietet systematisch aktualisierte Empfehlungen ohne einzelne numerische Effekte in diesem Abstract; die Struktur adressiert HCM als häufige genetische Herzerkrankung weltweit mit Fokus auf Risikostratifikation und individualisierte Behandlung. Leitlinien-Methodik: umfassende PubMed/EMBASE-Suche, Evidenztabellen, standardisierte Bewertung.",
-    transfer:"USA-Standard, international anerkannt, europäische Versorgung orientiert sich daran"
-  },
-  {
     journal:"Open Heart", year:"2026", pmid:"43172876",
     author:"Balčiūnaitė G et al.", pubdate:"11.12.2026",
     added:"11.12.2026",
@@ -2450,6 +2450,15 @@ const STUDIES = [
     result:"Bei Patienten, die für Antikoagulation geeignet sind, zeigen gepoolte RCT-Daten vergleichbare Schlaganfall- und Blutungsraten zwischen LAAC und medikamentöser Therapie; LAAC hatte niedrigere Raten nicht-prozeduraler Blutungen, aber erhöhte ischämische Schlaganfallrate. Bei Kontraindikation zu Antikoagulation bleibt Evidenz limitiert. Verfahrensrisiko ist niedrig, aber prozedulale Komplikationen erfordern sorgfältige Patientenselektion.",
     transfer:"Europäische Autoren und Leitlinien, international vergleichbare RCT-Standards"
   },
+  {
+    journal:"EuroIntervention", year:"2026", pmid:"43152265",
+    author:"Pan M et al.", pubdate:"07.12.2026",
+    added:"08.12.2026",
+    title:"Leitlinie zur perkutanen Behandlung ostial gelegener Zirkumflexläsionen: Handlungsempfehlungen der European Bifurcation Club",
+    sum:"Konsensuspapier zur optimalen Strategie bei interventioneller Behandlung von Bifurkationskomplikationen an der Zirkumflex – mit Fokus auf Bildgebung, Plaque-Modifikation und Stent-Strategien.",
+    result:"Für LM-0,0,1-Läsionen: Routinemäßig Druck-Messungen und intravaskulare Bildgebung empfohlen; Crossover-Stenting mit proximaler Optimierungstechnik meist bevorzugt. Drug-coated Balloon bleibt experimentell. Leitlinie identifiziert Wissenslücken: Randomisierte Vergleiche zwischen Crossover-Stenting und ostialem Zirkumflex-Stenting fehlen.",
+    transfer:"Europäische Expertengruppe, deutsche Zentren beteiligt – Verfahrensstandards übertragbar"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2463,8 +2472,8 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "14.12.2026";
-const ZUL_EIGENE = 17;
+const ZUL_STAND = "15.12.2026";
+const ZUL_EIGENE = 18;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 5;
 const ZUL_FDA = 2;
