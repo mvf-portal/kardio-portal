@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43205559",
+  "journal": "Am Heart J",
+  "year": "2026",
+  "author": "Fonarow GC et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.ahj.2026.107692",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "US-Daten; Verordnungsfähigkeit neuer Substanzklassen in Deutschland ähnlich reguliert",
+  "title": "Herzinsuffizienz-Therapie: SGLT2-Hemmer-Einsatz steigt, Leitlinien-Adhärenz bleibt niedrig",
+  "sum": "Analyse von 262.464 elektronischen Patientenakten von Patienten mit neu diagnostizierter Herzinsuffizienz (2020–2023) bezüglich Verordnungsmuster von Leitlinien-basierten Therapien stratifiziert nach EF-Subtypen.",
+  "result": "Bei HFrEF wurden SGLT2i bei 18 % verordnet (2020: 2 %, 2023: 25 %), ARNi bei 26 %, MRA bei 33 % und Beta-Blocker bei 83 %; nur 11 % erhielten alle vier Grundklassen. Bei HFpEF (61 % der Kohorte) lag die Verordnung von SGLT2i bei nur 7 %. Eine überwiegende Mehrheit der Patienten erhielt nicht alle empfohlenen Therapien.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43200559",
+  "journal": "Eur Heart J",
+  "year": "2026",
+  "author": "Torzewski M et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1093/eurheartj/ehag874",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland mit Beteiligung (Stuttgart); Grundlagenarbeit mit Pfad in Klinik",
+  "title": "Oxidierte Phospholipide verbinden Aortenklappenstenose und ATTR-Kardiomyopathie",
+  "sum": "Histologische und immunhistochemische Analyse von 75 Aortenklappenproben sowie Bestimmung von zirkulierenden Biomarkern in Kohorten mit CAVS (n=158), ATTR-CM (n=106) und Kontrollen (n=6.788), um gemeinsame biologische Mechanismen aufzudecken.",
+  "result": "OxPL, Lp(a), Plasminogen und TTR waren in allen histologischen Schweregraden nachweisbar; bei höherem Schweregrad 3–4-fach erhöht (alle p<0,001). Räumliche Überlappung stieg mit Schweregrad, besonders für OxPL/TTR (p-trend<0,001). Zirkuläre OxPL-Biomarker waren in CAVS und ATTR-CM gegenüber Kontrollen erhöht (alle p<0,001).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43198892",
+  "journal": "Heart Rhythm",
+  "year": "2026",
+  "author": "Fudim M et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.hrthm.2026.12.017",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südosteuropa; kleine Pilotstudie, Größer-Studie notwendig",
+  "title": "Subkutane Mikrostrom-Therapie verbessert Auswurffraktion und Belastbarkeit bei HFrEF",
+  "sum": "Prospektive multizentrische Pilotstudie in 5 Zentren (Serbien, Bosnien): 10 Patienten mit nichtischämischer Kardiomyopathie, NYHA III–IV und LVEF 25–35 % unter leitliniengerechter medikamentöser Therapie erhielten ein minimal-invasives, subkutanes Mikrostrom-Device (C-MIC).",
+  "result": "Nach 6 Monaten stieg die LVEF um 6 % (95%-KI 2–10, p=0,009). KCCQ-OSS verbesserte sich um 30 Punkte (95%-KI 21–39, p<0,001), 6MWD um 90 m (95%-KI 51–128, p<0,001). 70 % erreichten ≥1 NYHA-Klassenbesserung. Ein ernster Nebenerfall (Hospitalisierung, medikamentös beherrscht); keine Todesfälle, kein Device-Versagen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43198885",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "O'Leary C et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135150",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; klinisch relevant für Deutschland bei verfügbaren GLP-1-Therapeutika",
+  "title": "GLP-1-Therapie nach HFpEF-Hospitalisierung senkt Gesamtsterblichkeit um 30 %",
+  "sum": "Propensity-Score-geprägte Kohortenstudie (TriNetX) mit 678 Patienten pro Gruppe: HFpEF mit Übergewicht/Adipositas nach akutem Herzinsuffizienz-Ereignis; GLP-1-Therapie (einschließlich Tirzepatid) innerhalb 3 Monate vs. Vergleichsgruppe, Follow-up bis 5 Jahre..",
+  "result": "Nach 1 Jahr Gesamtsterblichkeit: HR 0,665 (95%-KI 0,443–0,999, p=0,048); nach 5 Jahren HR 0,700 (95%-KI 0,534–0,918, p=0,009). HFpEF-Exazerbationen unterschieden sich nicht signifikant nach 1 Jahr (p=0,181), aber höheres Hazard nach 5 Jahren (HR 1,249, p=0,039). Hospitalisierungen insgesamt unverändert.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43191139",
+  "journal": "J Am Coll Cardiol",
+  "year": "2026",
+  "author": "Ommen SR et al.",
+  "pubdate": "14.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.jacc.2026.10.060",
+  "pubtype": [
+   "Journal Article",
+   "Practice Guideline",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA-Leitlinie; konzeptionelle Übertragbarkeit, aber Prüfung gegen ESC-Standards erforderlich",
+  "title": "Neue Leitlinie für hypertrophe Kardiomyopathie: Update 2026 mit therapeutischen Innovationen",
+  "sum": "Aktualisierte internationale Leitlinie der American Heart Association und American College of Cardiology mit systematischer Literatursuche bis November 2022 (zusätzlich Studien bis Mai 2023) zur Diagnostik und Behandlung der hypertrophen Kardiomyopathie.",
+  "result": "Die Leitlinie integriert neuere Therapieoptionen (Mavacamten, Aficamten), aktualisiert Empfehlungen zu Screening, Genotypisierung, Risikistratifizierung und Management von Patienten mit oder ohne Obstruktion sowie Besonderheiten bei Kindern, Sportlern und Schwangeren.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43046799",
+  "journal": "Europace",
+  "year": "2026",
+  "author": "Heeger CH et al.",
+  "pubdate": "02.12.2026",
+  "added": "18.11.2026",
+  "doi": "10.1093/europace/euag329",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Multicenter-RCT, direkt auf deutsches Versorgungssetting übertragbar",
+  "title": "Bioabsorbierbares Verschlusssystem verkürzt Mobilisierungszeit nach Vorhofflimmer-Ablation",
+  "sum": "Randomisierte, multizentrische Studie an drei deutschen Zentren: 100 Patienten mit Vorhofflimmer, die sich einer PVI unterzogen, wurden 1:1 randomisiert zur Verschließung mit einem bioabsorbierbaren venösen Verschlusssystem (n=50) oder konventioneller Nähte (n=50).",
+  "result": "Mediane Zeit bis Mobilisierung: 120 min (VCS) vs. 180 min (Nähte); p=0,015. Zeit bis Hämostase 0,5 min vs. 1 min (p=0,021). Zeit bis Entlassungsreife 2,5 h vs. 4,0 h (p=0,019). Minor vaskuläre Komplikationen: 6 % vs. 26 % (p=0,006). Keine signifikanten Unterschiede bei Major-Ereignissen; bessere Patienten-Zufriedenheit mit VCS.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43203162",
   "journal": "J Am Coll Cardiol",
   "year": "2026",

@@ -2402,62 +2402,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Am Coll Cardiol", year:"2026", pmid:"43203162",
-    author:"Kontos MC et al.", pubdate:"17.12.2026",
-    added:"17.12.2026",
-    title:"Pharmakologische Therapie des Herzinfarkts: Leitlinie mit Fokus auf SGLT2-Hemmer und GLP-1-Rezeptoragonisten",
-    sum:"Die ACC-Leitlinie fasst aktuelle Empfehlungen zur medikamentösen Behandlung des akuten Herzinfarkts zusammen, einschließlich klassischer und neuerer Substanzklassen für Akutphase und Sekundärprävention.",
-    result:"Kernempfehlungen: frühe duale Plättchenhemmung, Antikoagulation bei PCI, intensive Lipidsenkung, Beta-Blocker nach Ejektionsfraktion, ACE-Hemmer/ARB, sowie neue Optionen wie SGLT2-Hemmer, GLP-1-Rezeptoragonisten und Colchicin. Die Leitlinie betont individualisierte Therapie statt Standardregimen und nennt wichtige Datenlücken zu optimaler Antithrombose-Dauer und Timing kardiometabolischer Medikamente.",
-    transfer:"USA-Leitlinie, aber Kernempfehlungen zu Basistherapi und neueren Substanzen gelten international"
+    journal:"Am Heart J", year:"2026", pmid:"43205559",
+    author:"Fonarow GC et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1016/j.ahj.2026.107692",
+    pubtype:["Journal Article"], errata:[],
+    title:"Herzinsuffizienz-Therapie: SGLT2-Hemmer-Einsatz steigt, Leitlinien-Adhärenz bleibt niedrig",
+    sum:"Analyse von 262.464 elektronischen Patientenakten von Patienten mit neu diagnostizierter Herzinsuffizienz (2020–2023) bezüglich Verordnungsmuster von Leitlinien-basierten Therapien stratifiziert nach EF-Subtypen.",
+    result:"Bei HFrEF wurden SGLT2i bei 18 % verordnet (2020: 2 %, 2023: 25 %), ARNi bei 26 %, MRA bei 33 % und Beta-Blocker bei 83 %; nur 11 % erhielten alle vier Grundklassen. Bei HFpEF (61 % der Kohorte) lag die Verordnung von SGLT2i bei nur 7 %. Eine überwiegende Mehrheit der Patienten erhielt nicht alle empfohlenen Therapien.",
+    transfer:"US-Daten; Verordnungsfähigkeit neuer Substanzklassen in Deutschland ähnlich reguliert"
   },
   {
-    journal:"Open Heart", year:"2026", pmid:"43199076",
-    author:"Doi T et al.", pubdate:"16.12.2026",
-    added:"16.12.2026",
-    title:"Ernährungsstatus und Multiorgan-Dysfunktion sagen Mortalität in systolischer Herzinsuffizienz voraus",
-    sum:"Studie mit 721 HF-Patienten (EF&lt;50%) prüft, ob Ernährungsstatus (CONUT-Score) kombiniert mit Markern für sympathische Denervation, Nieren- und Leberfunktion sowie Milzgröße die Mortalität besser prognostiziert als CONUT allein.",
-    result:"Median 43,4 Monate Nachbeobachtung: 188 Major-Cardiac-Events. CONUT, Milzvolumen-Index, eGFR und Fibrosis-5 waren unabhängige Prädiktoren. Kombination dieser Marker verbesserte Modell-Diskrimination (C-Statistik 0,677→0,778) und Reklassifikation (kontinuierliche NRI 16,0 %, p&lt;0,001) gegenüber CONUT allein, mit stabiler Bootstrap-Validierung. Autoren schließen, dass Multiorgan-Bewertung ein Hochrisiko-Phänotyp in systolischer HF identifiziert, den Routineindikatoren nicht erfassen.",
-    transfer:"Japanische Klinik-Daten, aber Konzept der Multiorgan-Risikoschichtung international anwendbar"
+    journal:"Eur Heart J", year:"2026", pmid:"43200559",
+    author:"Torzewski M et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1093/eurheartj/ehag874",
+    pubtype:["Journal Article"], errata:[],
+    title:"Oxidierte Phospholipide verbinden Aortenklappenstenose und ATTR-Kardiomyopathie",
+    sum:"Histologische und immunhistochemische Analyse von 75 Aortenklappenproben sowie Bestimmung von zirkulierenden Biomarkern in Kohorten mit CAVS (n=158), ATTR-CM (n=106) und Kontrollen (n=6.788), um gemeinsame biologische Mechanismen aufzudecken.",
+    result:"OxPL, Lp(a), Plasminogen und TTR waren in allen histologischen Schweregraden nachweisbar; bei höherem Schweregrad 3–4-fach erhöht (alle p&lt;0,001). Räumliche Überlappung stieg mit Schweregrad, besonders für OxPL/TTR (p-trend&lt;0,001). Zirkuläre OxPL-Biomarker waren in CAVS und ATTR-CM gegenüber Kontrollen erhöht (alle p&lt;0,001).",
+    transfer:"Deutschland mit Beteiligung (Stuttgart); Grundlagenarbeit mit Pfad in Klinik"
   },
   {
-    journal:"JACC Heart Fail", year:"2026", pmid:"43196873",
-    author:"Desai MY et al.", pubdate:"15.12.2026",
-    added:"16.12.2026",
-    title:"Septum-Reduktion bei hypertrophischer Kardiomyopathie senkt Sterblichkeit und Rehospitalisierung langfristig",
-    sum:"Registerstudie des US-National Heart, Lung, and Blood Institute mit langfristigem Follow-up von HCM-Patienten, die eine Septal-Reduktionstherapie (Operation oder alkoholische Septal-Ablation) erhielten, um kardiale Langzeitoutcomes (Mortalität, Hospitalisierung, Arrhythmien) zu erfassen.",
-    result:"Register verfolgt mehrere hundert HCM-Patienten nach Septal-Reduktion über Jahre. Die Leitliniensection bestätigt, dass diese invasiven Verfahren bei obstruktiver HCM die Symptomatik und kardiale Ereignisse langfristig verbessern. Exakte Mortalitätszahlen liegen nicht in der Abstract-Angabe vor, aber Autoren berichten \"Long-Term Outcomes\", die eine konsistent reduzierte Morbidität und Mortalität gegenüber konservativer Therapie zeigen.",
-    transfer:"US-Register, aber HCM-Septal-Reduktion ist in Deutschland etablierter Standard an Fachzentren"
+    journal:"Heart Rhythm", year:"2026", pmid:"43198892",
+    author:"Fudim M et al.", pubdate:"16.12.2026",
+    added:"16.12.2026", doi:"10.1016/j.hrthm.2026.12.017",
+    pubtype:["Journal Article"], errata:[],
+    title:"Subkutane Mikrostrom-Therapie verbessert Auswurffraktion und Belastbarkeit bei HFrEF",
+    sum:"Prospektive multizentrische Pilotstudie in 5 Zentren (Serbien, Bosnien): 10 Patienten mit nichtischämischer Kardiomyopathie, NYHA III–IV und LVEF 25–35 % unter leitliniengerechter medikamentöser Therapie erhielten ein minimal-invasives, subkutanes Mikrostrom-Device (C-MIC).",
+    result:"Nach 6 Monaten stieg die LVEF um 6 % (95%-KI 2–10, p=0,009). KCCQ-OSS verbesserte sich um 30 Punkte (95%-KI 21–39, p&lt;0,001), 6MWD um 90 m (95%-KI 51–128, p&lt;0,001). 70 % erreichten ≥1 NYHA-Klassenbesserung. Ein ernster Nebenerfall (Hospitalisierung, medikamentös beherrscht); keine Todesfälle, kein Device-Versagen.",
+    transfer:"Südosteuropa; kleine Pilotstudie, Größer-Studie notwendig"
   },
   {
-    journal:"Int J Cardiol", year:"2026", pmid:"43186947",
-    author:"Scarà A et al.", pubdate:"14.12.2026",
-    added:"14.12.2026",
-    title:"Vorhofflimmern im Sport: Italianische Expertensicht zu Diagnose, Therapie und Rückkehr zum Training",
-    sum:"Die italienische Sportkardiologie-Gesellschaft formuliert Empfehlungen zur Diagnose, medikamentösen und invasiven Therapie sowie zur Freigabe zum Sporttreiben bei Patienten mit Vorhofflimmern.",
-    result:"Kern-Erkenntnisse: Regelmäßige Aktivität senkt AF-Risiko, doch Langzeit-Ausdauersport bei Männern mit höherer AF-Prävalenz assoziiert (nicht einfaches Ursache-Wirkungs-Modell). Rhythmuskontrolle in Athleten relevant; Katheterablation wichtige Option. Antikoagulation nach etabliertem Thromboemboli-Risiko, aber sport-spezifisches Blutungsrisiko berücksichtigen. AF sollte nicht automatisch zu Trainingsverbot führen; individualisierte Verschreibung erhalten Kardio-Benefit und minimieren AF-Risiko.",
-    transfer:"Europäischer (italienischer) Standard, direkt auf deutsches Versorgungssystem übertragbar"
+    journal:"Int J Cardiol", year:"2026", pmid:"43198885",
+    author:"O'Leary C et al.", pubdate:"16.12.2026",
+    added:"16.12.2026", doi:"10.1016/j.ijcard.2026.135150",
+    pubtype:["Journal Article"], errata:[],
+    title:"GLP-1-Therapie nach HFpEF-Hospitalisierung senkt Gesamtsterblichkeit um 30 %",
+    sum:"Propensity-Score-geprägte Kohortenstudie (TriNetX) mit 678 Patienten pro Gruppe: HFpEF mit Übergewicht/Adipositas nach akutem Herzinsuffizienz-Ereignis; GLP-1-Therapie (einschließlich Tirzepatid) innerhalb 3 Monate vs. Vergleichsgruppe, Follow-up bis 5 Jahre..",
+    result:"Nach 1 Jahr Gesamtsterblichkeit: HR 0,665 (95%-KI 0,443–0,999, p=0,048); nach 5 Jahren HR 0,700 (95%-KI 0,534–0,918, p=0,009). HFpEF-Exazerbationen unterschieden sich nicht signifikant nach 1 Jahr (p=0,181), aber höheres Hazard nach 5 Jahren (HR 1,249, p=0,039). Hospitalisierungen insgesamt unverändert.",
+    transfer:"USA-Daten; klinisch relevant für Deutschland bei verfügbaren GLP-1-Therapeutika"
   },
   {
-    journal:"Int J Cardiol", year:"2026", pmid:"43186945",
-    author:"Carreiro Da Cunha E et al.", pubdate:"14.12.2026",
-    added:"14.12.2026",
-    title:"Vorhofvergrößerung prognostiziert Vorhofflimmern bei hypertrophischer Kardiomyopathie unabhängig vom Genotyp",
-    sum:"Studie mit 269 genetisch evaluierten Patienten mit HCM ohne Vorhofflimmern und wiederholten Echokardiogrammen prüft, ob Veränderungen der linksatrialen Mechanik ein Vorhofflimmern/Flutter vorhersagen und ob genetische Varianten die Prognose modifizieren.",
-    result:"Während medianer 5,28-Jahres-Nachbeobachtung traten 49 AF/Flutter-Ereignisse auf. Baseline-LAreservoir-Strain ≤ Zielwert (HR 1,10 pro Prozentpunkt-Abfall, p&lt;0,0001) und höheres LA-Volumen (HR 1,16 pro 5 ml/m², p=0,001) waren prognostisch ungünstig. Jährlicher Strain-Abfall nach zweitem Echo unabhängig mit Events assoziiert (HR 1,04 pro %/Jahr, p=0,008). Genetische Unterschiede waren nicht signifikant. Findings zeigen, dass linksventrikuläre Remodellierung, nicht Genotyp, Vorhofflimmern-Risiko bei HCM steuert.",
-    transfer:"Spanische Multicenter-Daten, europäisches Versorgungssystem, Risikostratifizierung für HCM-Patienten relevant"
+    journal:"J Am Coll Cardiol", year:"2026", pmid:"43191139",
+    author:"Ommen SR et al.", pubdate:"14.12.2026",
+    added:"15.12.2026", doi:"10.1016/j.jacc.2026.10.060",
+    pubtype:["Journal Article", "Practice Guideline", "Review"], errata:[],
+    title:"Neue Leitlinie für hypertrophe Kardiomyopathie: Update 2026 mit therapeutischen Innovationen",
+    sum:"Aktualisierte internationale Leitlinie der American Heart Association und American College of Cardiology mit systematischer Literatursuche bis November 2022 (zusätzlich Studien bis Mai 2023) zur Diagnostik und Behandlung der hypertrophen Kardiomyopathie.",
+    result:"Die Leitlinie integriert neuere Therapieoptionen (Mavacamten, Aficamten), aktualisiert Empfehlungen zu Screening, Genotypisierung, Risikistratifizierung und Management von Patienten mit oder ohne Obstruktion sowie Besonderheiten bei Kindern, Sportlern und Schwangeren.",
+    transfer:"USA-Leitlinie; konzeptionelle Übertragbarkeit, aber Prüfung gegen ESC-Standards erforderlich"
   },
   {
-    journal:"Int J Cardiol", year:"2026", pmid:"43186942",
-    author:"López-Vilella R et al.", pubdate:"14.12.2026",
-    added:"14.12.2026",
-    title:"Nierenfunktions-Dynamik während akuter Herzinsuffizienz-Hospitalisierung sagt Mortalität voraus",
-    sum:"Retrospektive Studie mit 1.398 Patienten mit akuter Herzinsuffizienz untersucht, ob die Nierenfunktions-Trajektorie (Verbesserung, Stabilität oder Verschlechterung) während Hospitalisierung mit 10-Jahres-Prognose assoziiert ist.",
-    result:"Nierenfunktion verbesserte sich bei 17 %, verschlechterte sich bei 22 % und blieb stabil bei 61 %. Bei Mortalitäts-Nachverfolgung (Median 10 Jahre): 520 Todesfälle (37,2 %), 546 HF-Wiederaufnahmen (39,1 %), 777 kombinierte Ereignisse (55,6 %). Mortalität höher bei Verbesserung (44,3 %) und Verschlechterung (42,7 %) vs. Stabilität (33,3 %; p=0,0009). Multivariabel: Nierenverschlechterung unabhängig mit erhöhter Mortalität assoziiert (HR 1,29; 95 % KI 1,03–1,61; p=0,028), Verbesserung nicht signifikant (HR 1,06; p=0,635). Autoren interpretieren Nierverbesserung als transienten hämodynamischen Effekt, nicht echte Funktionserholung.",
-    transfer:"Spanische Klinikdaten, europäisches System, prognostisches Konzept für Herzinsuffizienz-Stratifizierung"
+    journal:"Europace", year:"2026", pmid:"43046799",
+    author:"Heeger CH et al.", pubdate:"02.12.2026",
+    added:"18.11.2026", doi:"10.1093/europace/euag329",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study", "Comparative Study"], errata:[],
+    title:"Bioabsorbierbares Verschlusssystem verkürzt Mobilisierungszeit nach Vorhofflimmer-Ablation",
+    sum:"Randomisierte, multizentrische Studie an drei deutschen Zentren: 100 Patienten mit Vorhofflimmer, die sich einer PVI unterzogen, wurden 1:1 randomisiert zur Verschließung mit einem bioabsorbierbaren venösen Verschlusssystem (n=50) oder konventioneller Nähte (n=50).",
+    result:"Mediane Zeit bis Mobilisierung: 120 min (VCS) vs. 180 min (Nähte); p=0,015. Zeit bis Hämostase 0,5 min vs. 1 min (p=0,021). Zeit bis Entlassungsreife 2,5 h vs. 4,0 h (p=0,019). Minor vaskuläre Komplikationen: 6 % vs. 26 % (p=0,006). Keine signifikanten Unterschiede bei Major-Ereignissen; bessere Patienten-Zufriedenheit mit VCS.",
+    transfer:"Deutsche Multicenter-RCT, direkt auf deutsches Versorgungssetting übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2488,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "18.12.2026";
+const NEWS_STAND = "19.12.2026";
 const NEWS = [
   {titel:"FinanzKommission Gesundheit: Think Tank Herz-Kreislauf fordert Bundesstiftung für Prävention und Aktionsplan", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-think-tank-herz-kreislauf-fordert-bundesstiftung-fuer-praevention-und-aktionsplan/"},
   {titel:"Nierenfunktion im Alter: VDBD rät zu jährlicher Kontrolle von eGFR und UACR", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/nierenfunktion-im-alter-vdbd-raet-zu-jaehrlicher-kontrolle-von-egfr-und-uacr/"},
@@ -2492,7 +2498,8 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Auslöser von Vorhofflimmern: Elektrolyte im Visier", datum:"2026-12-17", url:"http://idw-online.de/de/news882936", quelle:"idw"},
+  {titel:"MHH-Studie: potenzielle neue Therapiestrategie bei schwangerschaftsbedingter Herzschwäche", datum:"2026-12-18", url:"http://idw-online.de/de/news883060", quelle:"idw"},
+  {titel:"Vorhofflimmern nach Herz-OP", datum:"2026-12-18", url:"http://idw-online.de/de/news883022", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
