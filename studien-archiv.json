@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43213316",
+  "journal": "Europace",
+  "year": "2026",
+  "author": "Vitolo M et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/europace/euag366",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche oder skandinavische Kohortendaten, universell verfügbare Laborparameter.",
+  "title": "RDW-CKD-Score für Sterblichkeitsrisiko bei Vorhofflimmern",
+  "sum": "In 1.027 Patienten mit Vorhofflimmern wurde ein einfacher Score aus Erythrozytenverteilungsbreite (RDW ≥14%) und glomerulärer Filtrationsrate (eGFR <60 mL/min/1,73 m²) konstruiert und in einem dänischen Register mit 18.652 Patienten validiert.",
+  "result": "Der RDW-CKD-Score war unabhängig mit erhöhter Gesamtsterblichkeit (adjustierte Hazard Ratio 2,01, 95%-KI 1,27–3,20 in der Testkohorte; konsistent in der Validierungskohorte) und einer Kompositum aus Tod, ACS, thromboembolischen Ereignissen und Herzinsuffizienz-Hospitalisierung assoziiert (aHR 1,60, 95%-KI 1,11–2,31). Die Diskriminationsfähigkeit war moderat bis niedrig, stieg aber, wenn der Score mit dem etablierten CHA₂DS₂-VA-Score kombiniert wurde.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212048",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Heitmann LA et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1136/openhrt-2026-004727",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Island, vergleichbares Versicherungssystem; Befund zur Prescribing-Inertia universell.",
+  "title": "Langfristige PPI nach PCI: Prescribing Inertia ohne Blutungsschutz",
+  "sum": "Isländische Kohortenstudie von 3.733 Patienten ohne vorherige PPI-Nutzung, die zwischen 2010–2020 erstmals einer PCI unterzogen wurden. Erfasst wurde, wie lange PPI nach einem Dual-Antiplatelet-Therapie-Fenster (2 Jahre) persistierten und ob dies mit klinischen Endpunkten assoziiert war.",
+  "result": "21,5 % der Patienten begannen PPIs; 51,9 % setzten diese über 2 Jahre hinaus fort. Persistierende Nutzung war mit weiblichem Geschlecht, Hypertonie und automatischen Dispensing-Systemen verbunden, aber nicht mit messbaren Blutungsrisikofaktoren. Persistierende vs. temporäre PPI-Nutzung war mit erhöhter Sterblichkeit (HR 2,87, 95%-KI 1,22–6,75) und Hospitalisierung (HR 1,67, 95%-KI 1,18–2,35) assoziiert, ohne Unterschied in MACE oder gastrointestinalen Blutungen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43211916",
+  "journal": "Am Heart J",
+  "year": "2026",
+  "author": "Zimmer CF et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.ahj.2026.107693",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Dänemark, Finnland, Schweden – vergleichbare nordeuropäische Gesundheitssysteme.",
+  "title": "NOTION-3: PCI vs. optimal medikamentöse Therapie bei TAVI+CAD – keine Geschlechtsunterschiede",
+  "sum": "Prespecified Subgruppenanalyse der NOTION-3-Studie (Nord- und Südeuropa, Skandinavien) mit 455 Patienten (148 Frauen, 307 Männer) mit schwerer Aortenstenose und signifikanter KHK, randomisiert zu PCI + TAVI oder optimal medikamentöser Therapie + TAVI, medianes Follow-up 3,1 Jahre.",
+  "result": "MACE (Tod, MI, Revasularisierung) trat auf in 23,3 % vs. 33,3 % der Frauen (HR 0,64, 95%-KI 0,34–1,18) und 27,9 % vs. 36,6 % der Männer (HR 0,73, 95%-KI 0,49–1,09). Keine statistisch signifikante Interaktion zwischen Geschlecht und Behandlung (P=0,72). Blutungen waren bei Frauen häufiger, zeigten aber auch keine signifikante Geschlechts-Behandlungs-Interaktion (P=0,43). Symptomatische Verbesserung war in allen vier Gruppen ähnlich.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43205622",
+  "journal": "Am J Cardiol",
+  "year": "2026",
+  "author": "Kusaka H et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.amjcard.2026.12.017",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan – beobachtungsbezogene Daten, aber Reperfusions-Mechanismus universell; Behandlungsselektions-Bias möglich.",
+  "title": "Prolongierte Perfusionsballon-Inflation verbessert ST-Segment-Auflösung bei STEMI",
+  "sum": "Prospektive multizentrische Beobachtungsstudie in Japan von 239 STEMI-Patienten mit Balloon-Prädilation: 67 erhielten prolongierte Perfusionsballon-Inflation, 172 Standard-Balloon-Inflation; Vergleich von Reperfusions-Parametern.",
+  "result": "TIMI-3-Fluss war in 94 % der Perfusionsballon- vs. 90 % der Standard-Ballon-Gruppe erreicht (p=0,784). ST-Segment-Auflösung (STR) trat auf in 82,1 % vs. 64,4 % auf (p=0,006). In adjustierter logistischer Regression waren längere Inflationsdauer und Perfusionsballon-Nutzung mit niedrigeren Chancen für fehlende STR assoziiert. Prozedurelle Komplikationen waren selten in beiden Gruppen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43192881",
+  "journal": "Am Heart J",
+  "year": "2026",
+  "author": "Whitlock R et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.ahj.2026.107694",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA und international, aber Studienprogramm ist klinisch relevant für strukturierte Herzchirurgie weltweit.",
+  "title": "BoxX-NoAF: chirurgische AF-Prävention bei Herzoperation – Studienprogramm",
+  "sum": "Laufende IDE-Studie (FDA-Prüfung von Medizinprodukten) an 75 Zentren in USA und international; 960 Patienten ≥65 Jahre, geplante Herzoperation mit kardiopulmonalem Bypass, CHA₂DS₂-VASc ≥3, ohne dokumentiertes Vorhofflimmern; Randomisierung zu prophylaktischer chirurgischer Ablation + LAA-Ausschluss vs. Standard.",
+  "result": "Primärer Endpunkt: postoperatives Vorhofflimmern (POAF) in den ersten 30 Tagen (kontinuierliches Rhythmus-Monitoring); sekundärer Endpunkt: Zeit bis klinisches AF-Ereignis von Tag 30–3 Jahre. Sicherheits-Endpunkt: Composite Major Adverse Events in 30 Tagen. Folge-up bis 3 Jahre geplant. Erwartete Abschluss der Rekrutierung 2027.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43191827",
+  "journal": "Circ Cardiovasc Imaging",
+  "year": "2026",
+  "author": "Molto M et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1161/CIRCIMAGING.125.018217",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grundlagenforschung mit klinischem Bezug – identifiziert Biomarker für Phänokonversion.",
+  "title": "DTI-CMR erkennt Kardiomyozyten-Desorganisation vor HCM-Manifestation",
+  "sum": "Prospektive DTI-CMR-Studie bei 25 genetisch positiven, phänotypisch negativen (G+LVH−) Trägern von HCM-verursachenden Sarkomeren-Genvarianten und 20 Kontrollpersonen ohne LV-Hypertrophie; Messung von Diffusionstensor-Parametern und Myokardstruktur.",
+  "result": "G+LVH− Patienten zeigten trotz normaler LV-Anatomie, Funktion und Strain erhöhte myokardiale Blättchen-Winkel (E2A sekundärer Eigenvektor) in Systole (70° vs. 64°, p=0,002) und Diastole (18° vs. 15°, p=0,02). Biphasische mittlere E2A war 44° (95%-KI 39–49) vs. 40° (95%-KI 37–43, p=0,0003) und blieb nach Adjustment für LV-Wanddicke, Strain und T1 signifikant. E2A zeigte hohe Diskriminationsfähigkeit (AUC 0,82, p<0,001).",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43205559",
   "journal": "Am Heart J",
   "year": "2026",
