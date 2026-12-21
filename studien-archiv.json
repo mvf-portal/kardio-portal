@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43216710",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "Zhao Y et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135167",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, prospektive Registeraufnahmen, Surrogatmarker ohne additiven Vorhersagewert, praktischer Nutzen begrenzt",
+  "title": "Phosphat-Albumin-Quotient prognostiziert Sterblichkeit nach Herzinfarkt",
+  "sum": "Duale Kohortenstudie (primäre Kohorte n=4.167, MIMIC-IV n=2.814) zur Assoziation des Phosphat-Albumin-Quotienten mit 30- und 365-Tage-Mortalität nach akutem Myokardinfarkt.",
+  "result": "Primäre Kohorte: Jede Verdoppelung des Phosphat-Albumin-Quotienten war assoziiert mit erhöhter 30-Tage-Mortalität (adjustierte HR 1,52; 95%-KI 1,08–2,14) und 365-Tage-Mortalität (HR 1,63; 95%-KI 1,20–2,20). MIMIC-IV zeigte stärkere Assoziationen (30-Tage HR 2,75; 95%-KI 2,47–3,07; 365-Tage HR 2,48; 95%-KI 2,27–2,71). Allerdings verbesserte PAR-Zusatz die Diskriminationsfähigkeit klinischer Variablen in der primären Kohorte nicht (AUC 30-Tage 0,894→0,891; 365-Tage 0,865→0,863).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43215994",
+  "journal": "JACC Heart Fail",
+  "year": "2026",
+  "author": "Abraham WT et al.",
+  "pubdate": "09.11.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.jchf.2026.103575",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studie mit deutschen Zentren (Berlin Charité), Smartphone-basiert, klinisch relevantes Timing-Signal braucht weitere Validierung",
+  "title": "Sprachanalyse erkennt Herzinsuffizienz-Exazerbationen 24 Tage vor klinischer Präsentation",
+  "sum": "Prospektive internationale Studie zur Validierung eines Sprach-Monitoring-Systems (HearO) für ambulante Herzinsuffizienz-Patienten mittels täglicher Smartphone-Aufnahmen.",
+  "result": "Bei 563 Patienten (Durchschnittsalter 67,6 Jahre, 71 % Männer) betrug die Sensitivität für das Erkennen von Herzinsuffizienz-Ereignissen 68,4 % (95%-KI 58,0–78,9 %), lag aber unter dem vordefinierten Zielwert von ≥60 %. Für alle Ereignisse 70,5 %. Herzinsuffizienz-Exazerbationen wurden durchschnittlich 24,1 Tage vor klinischer Präsentation erkannt. Die Quote ungeklärter Benachrichtigungen betrug 2,65 pro Patientenjahr (unter dem Zielwert von <3), Adhärenz 85 %, keine unerwünschten Ereignisse. Ausgezeichnete Usability (Durchschnittswerte 4,7–4,9 auf 5er-Skala).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43213314",
+  "journal": "Europace",
+  "year": "2026",
+  "author": "Imberti JF et al.",
+  "pubdate": "18.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/europace/euag368",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multicenterstudie (Italien, UK, Deutschland), nicht-invasive Risikostratifizierung für Deutsche Ablationszentren anwendbar",
+  "title": "Vorhofkardiomyopathie-Phänotypen prognostizieren Rezidiv-Vorhofflimmern nach Ablation",
+  "sum": "Prospektive europäische Studie zur Identifikation von Vorhofkardiomyopathie-Phänotypen mittels hochauflösender ECG und 3D-Echokardiographie bei 146 Patienten vor Vorhofflimmern-Ablation.",
+  "result": "Bei 68 % (99 von 146 Patienten) lag Vorhofflimmern vor. P-Wellen-Parameter (besonders P-Wellen-Dauer-Fläche in aVR) und linksatriale Remodeling-Marker waren signifikant mit Vorhofflimmern assoziiert (adjustierte OR 1,052; 95%-KI 1,024–1,065). Vier Vorhofkardiomyopathie-Phänotypen wurden definiert: keine (48,5 %), isoliert elektrisch (27,3 %), isoliert morpho-funktional (16,2 %), kombiniert (8,1 %). Kombinierte Phänotypen zeigten höchstes Rezidivrisiko nach 12 Monaten (adjustierte HR 5,96; 95%-KI 1,48–24,03) versus keine Vorhofkardiomyopathie.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43213307",
+  "journal": "Eur J Prev Cardiol",
+  "year": "2026",
+  "author": "Copeland V et al.",
+  "pubdate": "17.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1093/eurjpc/zwag628",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Israel, tertiäres Versorgungszentrum, Geschlechtsdiskrepanz bei HFpEF relevant für Deutsche Risikostratifizierung",
+  "title": "Hypertonie verschlechtert Prognose von Herzinsuffizienz bei Frauen stärker als bei Männern",
+  "sum": "Retrospektive Kohortenstudie von 32.892 Herzinsuffizienz-Patienten (2009–2024) an tertärem Zentrum zur Untersuchung geschlechtsspezifischer Unterschiede der Hypertonieassoziation mit Mortalität und Hospitalisierung.",
+  "result": "Hypertonie war bei Frauen signifikant mit erhöhter Mortalität assoziiert (HR 1,35; 95%-KI 1,21–1,52), nicht aber bei Männern (HR 0,97; 95%-KI 0,91–1,05; p für Interaktion <0,001). Für Herzinsuffizienz-Hospitalisierung: Frauen HR 1,21 (95%-KI 1,10–1,34), Männer HR 1,06 (95%-KI 0,96–1,16; p=0,01). Nach Gewichtung persistierte die geschlechtsspezifische Differenz für Mortalität (p=0,030), war aber für Hospitalisierung methodisch inkonsistent.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43187133",
+  "journal": "JACC Cardiovasc Interv",
+  "year": "2026",
+  "author": "Park J et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1016/j.jcin.2026.09.031",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, multinationale Registerdaten, Bifurkations-PCI-Strategie für europäische Zentren übertragbar",
+  "title": "Einfach-Stent-Strategie senkt Zielläsion-Versagen bei Bifurkationen um 45 %",
+  "sum": "Propensity-Score-gepufferte Kohortenstudie aus zwei prospektiven PCI-Registern (COBIS II/III) mit 1.410 Patienten mit Bifurkationsläsionen und komplexen Hochrisk-Merkmalen zur Vergleich 1- versus 2-Stent-Strategie über 5 Jahre.",
+  "result": "Nach 5 Jahren war Zielläsion-Versagen (kompositum Kardiotod, Myokardinfarkt, klinisch indizierte Revaskularisierung) bei 1-Stent-Strategie signifikant niedriger (7,7 % vs 14,0 %; HR 0,58; 95%-KI 0,42–0,80; p<0,001). Klinisch indizierte Zielläsion-Revaskularisierung: 4,4 % vs 10,7 % (HR 0,40; 95%-KI 0,26–0,61; p<0,001). Kardiotod und Myokardinfarkt waren zwischen Gruppen ähnlich (je p>0,80).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43187131",
+  "journal": "JACC Cardiovasc Interv",
+  "year": "2026",
+  "author": "Lee J et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1016/j.jcin.2026.09.012",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Comparative Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, Multicenterstudie, OCT-Verfügbarkeit in Deutschland unterschiedlich, aber Ergebnis für Höchstrisikogruppe relevant",
+  "title": "OCT-Guidance reduziert Herzinfarkt bei Linkshauptstamm-Intervention um 70 %",
+  "sum": "Randomisierte kontrollierte Subgruppenanalyse der OCCUPI-Studie zu 229 Patienten mit Linkshauptstamm-Intervention, verglichen OCT- versus Angiographie-gesteuerter PCI über 1 Jahr.",
+  "result": "OCT-Guidance reduzierte den primären Endpunkt (Kardiotod, Myokardinfarkt, Stent-Thrombose, zielgerichtete Revaskularisierung) nach 1 Jahr signifikant (5,3 % vs 13,8 %; HR 0,37; 95%-KI 0,14–0,94; p=0,037). Myokardinfarkt trat mit OCT seltener auf (2,7 % vs 10,3 %; HR 0,25; 95%-KI 0,07–0,87; p=0,030). Zielgerichtete Revaskularisierung zeigte Trend zur Reduktion (4,4 % vs 11,2 %; HR 0,38; 95%-KI 0,14–1,07; p=0,067).",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43213316",
   "journal": "Europace",
   "year": "2026",
