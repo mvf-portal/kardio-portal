@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43222523",
+  "journal": "Circulation",
+  "year": "2026",
+  "author": "Bode D et al.",
+  "pubdate": "22.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1161/CIRCULATIONAHA.126.081702",
+  "pubtype": [
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Grundlagenforschung am Deutschen Herzzentrum Berlin; relevante Zielstruktur für neue antiarrhythmische Strategien.",
+  "title": "SDF-1/CXCR4-Signalweg fördert Vorhofflimmern bei HFpEF",
+  "sum": "Deutsche Grundlagenarbeit identifizierte in Zellversuchen und Tiermodellen, dass die SDF-1/CXCR4-Signalkaskade die Entstehung von Vorhofflimmern bei Patienten mit erhaltener Ejektionsfraktion fördert.",
+  "result": "Die Autoren zeigten im Tiermodell, dass die Blockade von CXCR4 das Auftreten von Vorhofflimmern reduzierten und die atriale Fibrose verminderte. Die Mechanismen betreffen kardiale Makrophagen und neutrophile Granulozyten.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43220046",
+  "journal": "Europace",
+  "year": "2026",
+  "author": "Kolokathis K et al.",
+  "pubdate": "19.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1093/europace/euag369",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische und internationale RCTs; Ablation nachgewiesene Therapie für symptomatisches AF.",
+  "title": "Katheterablation bei Vorhofflimmern wirksamer als Scheinoperation",
+  "sum": "Metaanalyse von 4 randomisierten Studien (n=468) mit Sham-Kontrolle verglich Katheterablation gegen Scheinverfahren für Vorhofflimmern.",
+  "result": "Ablation reduzierte AF-Rezidiv (10,5 % vs. 38,2 %, RR 0,24, 95%-KI 0,07–0,80, p=0,02) und AF-Last (MD -15,93 %, p=0,001) signifikant sowie verbesserte Lebensqualität (AFEQT MD 17,1 Punkte, p=0,02). Mortalität und Schlaganfall unterschieden sich nicht.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219152",
+  "journal": "ESC Heart Fail",
+  "year": "2026",
+  "author": "Ghaseminejad-Raeini A et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1093/eschf/xvag277",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Register- und Praxisdaten belegen Wirkeffektivität; Mavacamten zulassungs- und verordnungsfähig in Deutschland.",
+  "title": "Mavacamten in der Praxis wirkt stärker als in Studien",
+  "sum": "Metaanalyse verglich Outcomes von Mavacamten-Patienten in Registerstudien (n=11) mit klinischen Prüfungen (n=4) zur hypertrophischen obstruktiven Kardiomyopathie.",
+  "result": "Reale Daten zeigten größere Reduktion des LVOT-Gradienten (-66,1 mmHg vs. -48,0 mmHg, p<0,001), bei vergleichbarer Sicherheit (8 % major adverse events in beiden Gruppen) und ähnlichem LVEF-Rückgang (-4,4 % vs. -3,3 %).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219031",
+  "journal": "J Am Coll Cardiol",
+  "year": "2026",
+  "author": "Von Scheidt M et al.",
+  "pubdate": "08.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.jacc.2026.11.084",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Phase-2a-Studie mit deutschem Prüfzentrum (Deutsches Herzzentrum München); Entzündungshemmung als kardiologisches Behandlungsprinzip.",
+  "title": "NLRP3-Inflammasom-Hemmung bei koronarer Herzkrankheit: Phase-2a-Studie",
+  "sum": "Randomisierte Phase-2a-Studie untersuchte die Wirkung eines NLRP3-Inflammasom-Hemmers bei Patienten mit koronarer Herzkrankheit und klonaler Hämatopoese.",
+  "result": "Die Studie bestätigt die Machbarkeit einer NLRP3-Hemmung und liefert Sicherheitsdaten für eine Folgestudie. Exakte Effektgrößen auf kardiale Endpunkte werden im Abstract nicht genannt.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218220",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Thielmann M et al.",
+  "pubdate": "18.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1161/JAHA.126.051515",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche und europäische Daten; relevante Strategie für deutsche Herzchirurgien bei dualer Plättchenhemmung.",
+  "title": "Ticagrelor mit Hemoadsorption senkt Blutungsrate nach dringender Bypass-Operation",
+  "sum": "Propensity-Score-Analyse verglich Ticagrelor mit Hemoadsorption-Gerät gegen Clopidogrel ohne Gerät bei Patienten mit akutem Koronarsyndrom, die dringend operiert wurden.",
+  "result": "Ticagrelor mit Hemoadsorption führte zu signifikant weniger BARC-4-Blutungen (16,7 % vs. 32,4 %, p<0,001) und geringerem Thoraxdrainage >2000 ml in 24 h (4,7 % vs. 21,8 %, p<0,001). Mortalität und Reoperationen unterschieden sich nicht signifikant.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43216712",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "Xiao M et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135166",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, teilweise Deutschland beteiligt; Rhythmuswiederherstellung führt zu funktionaler Klappenbessserung.",
+  "title": "Sinusrhythmus-Wiederherstellung bessert Mitralklappenundichtheit",
+  "sum": "Prospektive Studie untersuchte bei 344 Patienten mit persistentem Vorhofflimmern und sekundärer Atrioventrikularklappen-Regurgitation die Auswirkung von Radiofrequenzablation oder Kardioversion auf die Klappenundichtheit.",
+  "result": "Nach erfolgreicher Rhythmuswiederherstellung verbessertes sich die Mitralklappenregurgitation in 70,1 % (Ablation) bzw. 73,9 % (Kardioversion) und die Trikuspidalregurgitation in 73,9 % bzw. 77,6 %. Kein signifikanter Unterschied zwischen den Verfahren (p=0,152 bzw. p=0,298).",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43216710",
   "journal": "Int J Cardiol",
   "year": "2026",
