@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43223657",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Kida K et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1136/openhrt-2026-004612",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Japan, aber Belastungsparamter herzfrequenzunabhängig, Ergebnis auch für deutsches System relevant",
+  "title": "Ivabradin verbessert Belastungskapazität bei HFrEF nicht",
+  "sum": "Randomisierte kontrollierte Multicenterstudie aus Japan mit 63 HFrEF-Patienten: 12-wöchige Verblindung mit Ivabradin+Standardtherapie vs. Standardtherapie allein, primärer Endpunkt Peak-VO2-Änderung.",
+  "result": "Bei Woche 12 kein signifikanter Unterschied zwischen Gruppen in Peak-VO2-Änderung (Differenz 0,71 mL/kg/min, 95%-KI -0,88 bis 2,31). Bei Woche 24 ebenfalls kein Unterschied (Differenz -0,25 mL/kg/min, 95%-KI -1,81 bis 1,31). Peak-Sauerstoffpuls erhöhte sich in Ivabradin-Gruppe stärker (Differenz 1,5 mL/beat; 95%-KI 0,8–2,2).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43219039",
+  "journal": "J Am Coll Cardiol",
+  "year": "2026",
+  "author": "Böhm A et al.",
+  "pubdate": "08.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.jacc.2026.11.095",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Slowakei und Tschechien, vergleichbare europäische Gesundheitssysteme",
+  "title": "Hämodinamisch gesteuerte Strategie verhindert Herzinsuffizienzverschlechterung",
+  "sum": "Einzelarmige Studie zu nicht-invasivem Remote Monitoring mit hämodinamischen Parametern bei Herzinsuffizienzpatienten in der Slowakei, Tschechien und UK.",
+  "result": "99,0% der Patienten blieben hospitalisierungsfrei, bei 1,0% Reintervention über 12 Monate. Die Strategie zeigte sich feasible für die Dekompenationsverhinderung in einem europäischen Routinesetting.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218238",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Agnino A et al.",
+  "pubdate": "18.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1161/JAHA.126.050087",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien (Europa), spezialisiertes hochvolumiges Zentrum, Strukturen vergleichbar mit deutschen Herzzentren",
+  "title": "Roboter-gestützte Mitralklappenreparation mit dauerhaften Echo-Ergebnissen",
+  "sum": "Retrospektive Analyse von 290 Patienten mit degenerativer Mitralinsuffizienz, die robotisch-assistierte minimalinvasive Reparation erhielten an einem hochvolumigen europäischen Zentrum in Bergamo (Italien).",
+  "result": "Erfolgsquote 99,7%, 30-Tage-Mortalität 0%, Konversionsrate zu Sternotomie 1,0%. Nach mittlerem Follow-up von 12 Monaten: Freiheit von moderater oder höhergradiger Mitralklappeninsuffizienz 100% bei 1 Jahr, 99,3% bei 3 Jahren, 98,6% bei 5 Jahren, Reintervention 1,0%.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218226",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Kahrovic A et al.",
+  "pubdate": "18.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1161/JAHA.126.050130",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Österreich, europäisches Versicherungssystem, vergleichbare klinische Strukturen",
+  "title": "Frauen nach Mitralklappenoperation häufiger stationär",
+  "sum": "Retrospektive Analyse von 2355 Patienten (1021 Frauen, 1334 Männer) an der Medizinischen Universität Wien mit Vergleich geschlechtsspezifischer Langzeitergebnisse nach Mitralklappenoperation über 15 Jahre.",
+  "result": "Frauen zeigten signifikant höheres Risiko für kardiale Wiederaufnahmen (adjustierte sHR 1,73, 95%-KI 1,25–2,38; p<0,001). Kumulative Inzidenz kardiale Wiederaufnahme bei 15 Jahren: 27,1%±5,6% bei Frauen vs. 16,5%±3,2% bei Männern. Reintervention und Sterblichkeit unterschieden sich nicht signifikant.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43218208",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Hinkov H et al.",
+  "pubdate": "18.12.2026",
+  "added": "20.12.2026",
+  "doi": "10.1161/JAHA.126.052733",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Charité Berlin), deutsches Hochvolumenzentrum, direkt übertragbar",
+  "title": "TAVR und sternum-sparende OP bei Aorteninsuffizienz vergleichbar feasibel",
+  "sum": "Vergleichende Analyse von 82 Patienten mit schwerer reiner Aorteninsuffizienz: 44 mit AR-spezifischer TAVR (JenaValve), 38 mit sternum-sparender chirurgischer Aortenklappenersatz an deutschem Herzzentrum.",
+  "result": "Technischer Erfolg 100% in beiden Gruppen. 30-Tage-Device-Erfolg TAVR 100%, SAVR 92,1% (p=0,095). Early Safety TAVR 72,7% vs. SAVR 92,1% (p=0,043), getrieben durch höhere Schrittmacherimplantation (27,3% vs. 0%; p<0,001). 30-Tage-Mortalität 0% in beiden Gruppen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43081722",
+  "journal": "Eur Heart J",
+  "year": "2026",
+  "author": "Heidecker B et al.",
+  "pubdate": "25.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1093/eurheartj/ehag818",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und UK (Charité Berlin, Imperial College London), europäische Versorgungskontexte",
+  "title": "Impfung, Entzündung und Vorhofflimmern: neue Perspektiven der Prävention",
+  "sum": "Narratives Übersichtswerk zu Mechanismen zwischen Vakzination, inflammatorischen Markern und Vorhofflimmerrückkehr mit Fokus auf klinische Implikationen für die kardiovaskuläre Prävention.",
+  "result": "Die Autoren identifizierten bidirektionale Beziehungen: Manche Impfungen können transient Inflammation steigern und Vorhofflimmern auslösen, doch langfristig überwiegt präventiver Nutzen. Inflammatorische Biomarker könnten Risikostratifizierung für Vorhofflimmer-Rezidive verbessern.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222523",
   "journal": "Circulation",
   "year": "2026",
