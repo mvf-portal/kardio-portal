@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43237134",
+  "journal": "Circ Heart Fail",
+  "year": "2026",
+  "author": "Hope K et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1161/CIRCHEARTFAILURE.126.014197",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kleine Studiengröße (n=28), Mechanismus-Erkenntnisse für künftige Therapeutika relevant",
+  "title": "Karotisreflex-Überaktivität verursacht Atemstörungen bei HFpEF unter Belastung",
+  "sum": "Studie untersuchte, ob die Überempfindlichkeit des Karotisreflexes zur Atemstörung bei Belastung in HFpEF beiträgt, gemessen an der ventilatorischen Reaktion auf Hypoxie und Effekt von Dopamin-Infusion.",
+  "result": "HFpEF-Patienten zeigten erhöhte hypoxische ventilatorische Reaktion (-0,69±0,56 versus -0,18±0,16 L/min pro SaO2% bei Kontrollen; p=0,013). Dopamin reduzierte das ventilatorische Äquivalent für CO₂ in HFpEF (34,7±7,3 versus 37,0±7,3; p=0,042), nicht aber bei Kontrollen. Dies belegt, dass Karotisreflex-Hyperaktivität zur Belastungs-Atemstörung in HFpEF beiträgt.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43231104",
+  "journal": "Circulation",
+  "year": "2026",
+  "author": "Supriami K et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1161/CIRCULATIONAHA.126.081681",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA und internationale Kohorten; Befund unabhängig von Healthcare-System, Risikostratifikation übertragbar",
+  "title": "Genetische Anfälligkeit erhöht Risiko für linksventrikuläre Dysfunktion bei KHK",
+  "sum": "Großangelegte Genomik-Studie in 1,28 Mio. Teilnehmern untersuchte, ob genetische Varianten in Kardiomyopathie-Genen die Entwicklung von ischämischer Kardiomyopathie bei bestehender KHK vorhersagen.",
+  "result": "Träger von DCM-Raritätsvarianten hatten 3,36-fach erhöhtes Odds Ratio für ischämische Kardiomyopathie (95%-KI 2,81–4,03). Bei 122.505 KHK-Patienten zeigten Träger erhöhtes Risiko für Linksventrikuläre Dysfunktion (adjustierte Hazard Ratio 2,40; 95%-KI 1,61–3,59). Polygenes Risiko-Score TOP-Quintile hatte HR 1,24 (95%-KI 1,14–1,35).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43223655",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Li F et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1136/openhrt-2026-004478",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, 2012–2026, aber Effekt-Schätzung unabhängig von Versorgungssystem",
+  "title": "Bikuspide Aortenklappe erhöht TAVR-Mortalität nicht nach Adjustierung",
+  "sum": "Prospektive Registerstudie verglich 465 TAVR-Patienten mit bikuspider versus 687 mit trikuspider Aortenklappe über 3 Jahre auf Sterblichkeit nach Adjust für Konfundierung.",
+  "result": "Rohe Mortalität war niedriger mit bikuspider Klappe (HR 0,64; 95%-KI 0,47–0,87), aber nach Adjustierung für Alter und Komorbiditäten nicht signifikant (HR 0,78; 95%-KI 0,57–1,07). Kardiovaskuläre Todesfälle unterschieden sich nicht (adjustierte HR 0,93; 95%-KI 0,64–1,37). Unterschied war auf nicht-kardiovaskuläre Todesfälle beschränkt (p=0,007).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43223496",
+  "journal": "Am J Cardiol",
+  "year": "2026",
+  "author": "Angelopoulou SM et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.amjcard.2026.12.030",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Griechisches Zentrum, vergleichbare Echokardiographie-Standards wie Deutschland",
+  "title": "Myokardiale Arbeit hilft, Arrhythmie-Risiko bei HCM zu stratifizieren",
+  "sum": "Studie untersuchte, ob linksventrikuläre myokardiale Arbeit bei obstruktiver und nicht-obstruktiver HCM mit Kammerarrhythmien assoziiert ist und die Risikostratifikation verbessert.",
+  "result": "Bei 224 HCM-Patienten war niedrigere global constructive work (GCW) mit Arrhythmien assoziiert (OR 0,84 pro 100 mmHg% Anstieg, p=0,004). Zusätzlich zu HCM Risk-SCD verbesserte GCW die C-Statistik von 0,62 auf 0,76 (p=0,003), auch nach Adjust für LVEF und Obstruktions-Status.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43209834",
+  "journal": "ESC Heart Fail",
+  "year": "2026",
+  "author": "Rakisheva A et al.",
+  "pubdate": "06.11.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/eschf/xvag264",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "55 Zentren in Deutschland, Österreich, Schweiz; direkt auf deutsche Strukturen übertragbar",
+  "title": "ESC-Summit: Umsetzung von Herzinsuffizienz-Leitlinien in europäischen Versorgungssystemen",
+  "sum": "Konsensuspapier von Experten aus 50 europäischen und internationalen Kardiologen-Zentren beschreibt zentrale Barrieren und Strategien zur besseren Implementierung von HF-Behandlung in der Praxis.",
+  "result": "Kernaussagen: Nur 25–50 % der HF-Patienten erhalten leitliniengerechte Medikation; Lücke zwischen Evidenz und Praxis besonders in Südosteuropa und bei älteren Patienten größer. Empfehlungen: Spezialisierte HF-Clinics, Task-Sharing mit Pflegekräften, strukturierte Nachsorge, digitale Monitoring-Tools.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231480",
   "journal": "JAMA Cardiol",
   "year": "2026",

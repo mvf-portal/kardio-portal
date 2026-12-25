@@ -2415,68 +2415,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "24. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JAMA Cardiol", year:"2026", pmid:"43231475",
-    author:"Badoz M et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.1001/jamacardio.2026.5817",
+    journal:"Circ Heart Fail", year:"2026", pmid:"43237134",
+    author:"Hope K et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1161/CIRCHEARTFAILURE.126.014197",
     pubtype:["Journal Article"], errata:[],
-    title:"Vorhofflimmern nach PFO-Verschluss: Früh transient, späte Rezidive selten",
-    sum:"Prospektive französische Multicenter-Kohortenstudie mit kontinuierlichem Rhythmus-Monitoring bei 238 Patienten nach perkutanem PFO-Verschluss wegen Schlaganfall.",
-    result:"Vorhofflimmern trat bei 27,7 % innerhalb 2 Monaten und 34,0 % über 24 Monate auf. 81,5 % der ersten Episoden ereigneten sich in den ersten 2 Monaten; über 90 % der Patienten mit VHF im 1. Jahr blieben später rezidivfrei. Erste VHF-Episoden nach 18 Monaten waren nicht dokumentiert.",
-    transfer:"Frankreich, vergleichbares europäisches Versicherungssystem, kontinuierliche Telemetrie wie auch in Deutschland verfügbar."
+    title:"Karotisreflex-Überaktivität verursacht Atemstörungen bei HFpEF unter Belastung",
+    sum:"Studie untersuchte, ob die Überempfindlichkeit des Karotisreflexes zur Atemstörung bei Belastung in HFpEF beiträgt, gemessen an der ventilatorischen Reaktion auf Hypoxie und Effekt von Dopamin-Infusion.",
+    result:"HFpEF-Patienten zeigten erhöhte hypoxische ventilatorische Reaktion (-0,69±0,56 versus -0,18±0,16 L/min pro SaO2% bei Kontrollen; p=0,013). Dopamin reduzierte das ventilatorische Äquivalent für CO₂ in HFpEF (34,7±7,3 versus 37,0±7,3; p=0,042), nicht aber bei Kontrollen. Dies belegt, dass Karotisreflex-Hyperaktivität zur Belastungs-Atemstörung in HFpEF beiträgt.",
+    transfer:"Kleine Studiengröße (n=28), Mechanismus-Erkenntnisse für künftige Therapeutika relevant"
   },
   {
-    journal:"JAMA Cardiol", year:"2026", pmid:"43231480",
-    author:"Chatur S et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.1001/jamacardio.2026.5858",
+    journal:"Circulation", year:"2026", pmid:"43231104",
+    author:"Supriami K et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.1161/CIRCULATIONAHA.126.081681",
     pubtype:["Journal Article"], errata:[],
-    title:"Ambulante Diuretika-Steigerung bei Herzinsuffizienz: Häufiger, prognoseträchtig, prüfbar",
-    sum:"Querschnitts-Analyse von 17.060 Patienten aus drei HFpEF-Trials (PARAGON-HF, DELIVER, FINEARTS-HF) zur prognostischen Bedeutung ambulanter oraler Diuretika-Intensivierung als Endpunkt.",
-    result:"Ambulante Diuretika-Steigerung war erste Verschlechterung in 45,6–65,4 % der Fälle; über 70 % führten nicht zu Hospitalisierung oder kardiovaskulärem Tod; mit allen Therapieklassen signifikant reduziert; Einführung als Endpunkt könnte Trialdauer um 15–25 Monate verkürzen.",
-    transfer:"USA-Daten, aber Endpunkt-Definition international übertragbar, auch für deutsches Versorgungssystem relevant."
+    title:"Genetische Anfälligkeit erhöht Risiko für linksventrikuläre Dysfunktion bei KHK",
+    sum:"Großangelegte Genomik-Studie in 1,28 Mio. Teilnehmern untersuchte, ob genetische Varianten in Kardiomyopathie-Genen die Entwicklung von ischämischer Kardiomyopathie bei bestehender KHK vorhersagen.",
+    result:"Träger von DCM-Raritätsvarianten hatten 3,36-fach erhöhtes Odds Ratio für ischämische Kardiomyopathie (95%-KI 2,81–4,03). Bei 122.505 KHK-Patienten zeigten Träger erhöhtes Risiko für Linksventrikuläre Dysfunktion (adjustierte Hazard Ratio 2,40; 95%-KI 1,61–3,59). Polygenes Risiko-Score TOP-Quintile hatte HR 1,24 (95%-KI 1,14–1,35).",
+    transfer:"USA und internationale Kohorten; Befund unabhängig von Healthcare-System, Risikostratifikation übertragbar"
   },
   {
-    journal:"Circ Cardiovasc Interv", year:"2026", pmid:"43230671",
-    author:"Singh A et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.1161/CIRCINTERVENTIONS.126.017159",
+    journal:"Am J Cardiol", year:"2026", pmid:"43223496",
+    author:"Angelopoulou SM et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1016/j.amjcard.2026.12.030",
     pubtype:["Journal Article"], errata:[],
-    title:"TAVI-Ventile: Ballonexpandierbar sicherer in der Frühphase",
-    sum:"Multizenter-Kohortenstudie von 2996 TAVI-Patienten (2012–2023) mit Instrumental-Variablen-Analyse zur Sicherheit und Effektivität von ballonexpandierbaren vs. selbstexpandierenden Ventilen.",
-    result:"30-Tage-Früh-Sicherheit: ballonexpandierbar 20,1 %, selbstexpandierend 28,0 %; bei Provider-Präferenz-Subgruppe 25,4 Prozentpunkte niedrigere Früh-Komplikationen für BEV; weniger Schlaganfälle (3,9 Pkt.) und Schrittmacher (13,2 Pkt.); 1-Jahres-Effektivität identisch.",
-    transfer:"USA-Daten, aber Ventil-Vergleich geräteunabhängig für deutsche Praxis relevant."
+    title:"Myokardiale Arbeit hilft, Arrhythmie-Risiko bei HCM zu stratifizieren",
+    sum:"Studie untersuchte, ob linksventrikuläre myokardiale Arbeit bei obstruktiver und nicht-obstruktiver HCM mit Kammerarrhythmien assoziiert ist und die Risikostratifikation verbessert.",
+    result:"Bei 224 HCM-Patienten war niedrigere global constructive work (GCW) mit Arrhythmien assoziiert (OR 0,84 pro 100 mmHg% Anstieg, p=0,004). Zusätzlich zu HCM Risk-SCD verbesserte GCW die C-Statistik von 0,62 auf 0,76 (p=0,003), auch nach Adjust für LVEF und Obstruktions-Status.",
+    transfer:"Griechisches Zentrum, vergleichbare Echokardiographie-Standards wie Deutschland"
   },
   {
-    journal:"Circ Heart Fail", year:"2026", pmid:"43222548",
-    author:"Shaikh P et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.1161/CIRCHEARTFAILURE.126.014608",
+    journal:"Open Heart", year:"2026", pmid:"43223655",
+    author:"Li F et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1136/openhrt-2026-004478",
     pubtype:["Journal Article"], errata:[],
-    title:"Remote Monitoring ohne aktive Mitarbeit: Passive Sensoren erreichen höhere Datenkontinuität",
-    sum:"Prospektive single-arm Machbarkeitsstudie bei 100 Herzinsuffizienz-Patienten mit bettseitigem Ballistokardiograph, Waage, Blutdruckmanschette und Tablet über 6 Monate.",
-    result:"Mediane Datenübertragung Ballistokardiograph 89,8 %, aktive Geräte (Waage 77,5 %, RR 75,0 %); Sensor-abhängig: passive Geräte zeigten stabilere Übertragung über Zeit als patientengesteuerte Geräte; Kansas-City-Score-Änderung 2,1 Punkte; keine signifikanten Unterschiede bei ungeplanten Visitationen.",
-    transfer:"USA-Studie, aber passives Monitoring-Konzept übertragbar auf deutsche HF-Versorgung."
+    title:"Bikuspide Aortenklappe erhöht TAVR-Mortalität nicht nach Adjustierung",
+    sum:"Prospektive Registerstudie verglich 465 TAVR-Patienten mit bikuspider versus 687 mit trikuspider Aortenklappe über 3 Jahre auf Sterblichkeit nach Adjust für Konfundierung.",
+    result:"Rohe Mortalität war niedriger mit bikuspider Klappe (HR 0,64; 95%-KI 0,47–0,87), aber nach Adjustierung für Alter und Komorbiditäten nicht signifikant (HR 0,78; 95%-KI 0,57–1,07). Kardiovaskuläre Todesfälle unterschieden sich nicht (adjustierte HR 0,93; 95%-KI 0,64–1,37). Unterschied war auf nicht-kardiovaskuläre Todesfälle beschränkt (p=0,007).",
+    transfer:"China, 2012–2026, aber Effekt-Schätzung unabhängig von Versorgungssystem"
   },
   {
-    journal:"Europace", year:"2026", pmid:"43209076",
-    author:"Proietti M et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1093/europace/euag362",
+    journal:"ESC Heart Fail", year:"2026", pmid:"43209834",
+    author:"Rakisheva A et al.", pubdate:"06.11.2026",
+    added:"18.12.2026", doi:"10.1093/eschf/xvag264",
     pubtype:["Journal Article"], errata:[],
-    title:"Schlaganfallprävention bei Vorhofflimmern: Personalisierte Antikoagulation im Wandel",
-    sum:"State-of-the-Art-Review zur evolvierten Risikostratifizierung und Therapie bei Vorhofflimmern und Schlaganfallrisiko angesichts niedrigerer Ereignisraten in aktuellen Kohorten, neuer Screeningmethoden und zunehmender Multimorbidität.",
-    result:"Aktuelle Kohorten zeigen niedrigere absolute Schlaganfallrisiken; Dosis-Anpassung von Antikoagulantien, Vorhofohrenappendix-Verschluss und Faktor-XI-Inhibitoren bieten neue Optionen; personalisierte, dynamische Entscheidungsfindung durch integrierte Versorgung wird empfohlen.",
-    transfer:"Europäische Autoren, Leitlinien-relevante Synthese für deutsches DMP-Vorhofflimmern."
-  },
-  {
-    journal:"JACC Cardiovasc Interv", year:"2026", pmid:"43187141",
-    author:"Tartaglia F et al.", pubdate:"14.12.2026",
-    added:"14.12.2026", doi:"10.1016/j.jcin.2026.10.029",
-    pubtype:["Journal Article"], errata:[],
-    title:"Bikuspide Aortenklappen in TAVI: Dysfunction-Risiko bei Raphe-Typ erhöht",
-    sum:"AD-HOC-Registry-Substudie zu Dauer und Ausmaß von Mitralklappeninsuffizienz und struktureller Verschlechterung nach TAVI bei bikuspiden Aortenklappen-Morphotypen.",
-    result:"Raphe-Typ-Patienten zeigten höhere Raten und schnellere Progression von Klappeninsuffizienz und struktureller Degeneration als Non-Raphe-Typen; erhöhtes Risiko für mittel- bis langfristige Dysfunktion; Morphologie relevant für Patientenauswahl.",
-    transfer:"Europäische Multicenter-Registry, vergleichbare TAVR-Praktiken in Deutschland."
+    title:"ESC-Summit: Umsetzung von Herzinsuffizienz-Leitlinien in europäischen Versorgungssystemen",
+    sum:"Konsensuspapier von Experten aus 50 europäischen und internationalen Kardiologen-Zentren beschreibt zentrale Barrieren und Strategien zur besseren Implementierung von HF-Behandlung in der Praxis.",
+    result:"Kernaussagen: Nur 25–50 % der HF-Patienten erhalten leitliniengerechte Medikation; Lücke zwischen Evidenz und Praxis besonders in Südosteuropa und bei älteren Patienten größer. Empfehlungen: Spezialisierte HF-Clinics, Task-Sharing mit Pflegekräften, strukturierte Nachsorge, digitale Monitoring-Tools.",
+    transfer:"55 Zentren in Deutschland, Österreich, Schweiz; direkt auf deutsche Strukturen übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2487,7 +2477,7 @@ const RADAR_STAND = "24.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#kardio";
 const RADAR_EIGENES = 13;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2026-12-31", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-01-08"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], [], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2501,7 +2491,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "24.12.2026";
+const NEWS_STAND = "25.12.2026";
 const NEWS = [
   {titel:"Herzinfarkt an Feiertagen: Herzstiftung warnt vor Zögern beim Notruf", datum:"2026-12-21", url:"https://www.monitor-versorgungsforschung.de/news/herzinfarkt-an-feiertagen-herzstiftung-warnt-vor-zoegern-beim-notruf/"},
   {titel:"FinanzKommission Gesundheit: Think Tank Herz-Kreislauf fordert Bundesstiftung für Prävention und Aktionsplan", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-think-tank-herz-kreislauf-fordert-bundesstiftung-fuer-praevention-und-aktionsplan/"},
