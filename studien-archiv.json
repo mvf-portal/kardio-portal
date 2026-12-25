@@ -90,6 +90,25 @@
   "aufgenommen": "2026-12-25"
  },
  {
+  "pmid": "43158160",
+  "journal": "J Am Heart Assoc",
+  "year": "2026",
+  "author": "Lalani C et al.",
+  "pubdate": "18.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.1161/JAHA.126.050720",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten aus großem Katheter-Register; Übertragbarkeit von europäischen RCT-Ergebnissen auf US-Versorgung nachgewiesen.",
+  "title": "Bioadaptor-Stent senkt Zielläsionen-Versagen auch bei US-Patienten gleich wie in Schweden",
+  "sum": "Nachdem Studien zur Effektivität von Medizinprodukten häufig außerhalb der USA durchgeführt werden, wurde untersucht, ob die schwedische INFINITY-SWEDEHEART-Studie zum DynamX-Bioadaptor-Stent versus Drug-Eluting-Stent auf US-amerikanische Patienten mit koronarer Artery-Disease übertragbar ist.",
+  "result": "Bei 2.399 Probanden der schwedischen Studie und 1.283.604 geeigneten US-Patienten aus einem Katheter-Register zeigte sich nach Gewichtung auf US-Population für den Bioadaptor eine geschätzte Zielläsionen-Versagen-Rate von 2,35% versus 3,59% beim Drug-Eluting-Stent (absolute Risikodifferenz −1,25 Prozentpunkte, p<0,001 für Nichtunterlegenheit). Trotz unterschiedlicher Patientenzusammensetzung (US-Kohorte jünger, mehr Diabetes und Adipositas) blieben die Behandlungseffekte vergleichbar.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231480",
   "journal": "JAMA Cardiol",
   "year": "2026",

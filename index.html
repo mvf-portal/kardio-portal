@@ -2415,7 +2415,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "25. Dez. 2026, 05:26 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2439,16 +2439,6 @@ const STUDIES = [
     transfer:"USA und internationale Kohorten; Befund unabhängig von Healthcare-System, Risikostratifikation übertragbar"
   },
   {
-    journal:"Am J Cardiol", year:"2026", pmid:"43223496",
-    author:"Angelopoulou SM et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.1016/j.amjcard.2026.12.030",
-    pubtype:["Journal Article"], errata:[],
-    title:"Myokardiale Arbeit hilft, Arrhythmie-Risiko bei HCM zu stratifizieren",
-    sum:"Studie untersuchte, ob linksventrikuläre myokardiale Arbeit bei obstruktiver und nicht-obstruktiver HCM mit Kammerarrhythmien assoziiert ist und die Risikostratifikation verbessert.",
-    result:"Bei 224 HCM-Patienten war niedrigere global constructive work (GCW) mit Arrhythmien assoziiert (OR 0,84 pro 100 mmHg% Anstieg, p=0,004). Zusätzlich zu HCM Risk-SCD verbesserte GCW die C-Statistik von 0,62 auf 0,76 (p=0,003), auch nach Adjust für LVEF und Obstruktions-Status.",
-    transfer:"Griechisches Zentrum, vergleichbare Echokardiographie-Standards wie Deutschland"
-  },
-  {
     journal:"Open Heart", year:"2026", pmid:"43223655",
     author:"Li F et al.", pubdate:"21.12.2026",
     added:"21.12.2026", doi:"10.1136/openhrt-2026-004478",
@@ -2459,6 +2449,16 @@ const STUDIES = [
     transfer:"China, 2012–2026, aber Effekt-Schätzung unabhängig von Versorgungssystem"
   },
   {
+    journal:"Am J Cardiol", year:"2026", pmid:"43223496",
+    author:"Angelopoulou SM et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1016/j.amjcard.2026.12.030",
+    pubtype:["Journal Article"], errata:[],
+    title:"Myokardiale Arbeit hilft, Arrhythmie-Risiko bei HCM zu stratifizieren",
+    sum:"Studie untersuchte, ob linksventrikuläre myokardiale Arbeit bei obstruktiver und nicht-obstruktiver HCM mit Kammerarrhythmien assoziiert ist und die Risikostratifikation verbessert.",
+    result:"Bei 224 HCM-Patienten war niedrigere global constructive work (GCW) mit Arrhythmien assoziiert (OR 0,84 pro 100 mmHg% Anstieg, p=0,004). Zusätzlich zu HCM Risk-SCD verbesserte GCW die C-Statistik von 0,62 auf 0,76 (p=0,003), auch nach Adjust für LVEF und Obstruktions-Status.",
+    transfer:"Griechisches Zentrum, vergleichbare Echokardiographie-Standards wie Deutschland"
+  },
+  {
     journal:"ESC Heart Fail", year:"2026", pmid:"43209834",
     author:"Rakisheva A et al.", pubdate:"06.11.2026",
     added:"18.12.2026", doi:"10.1093/eschf/xvag264",
@@ -2467,6 +2467,16 @@ const STUDIES = [
     sum:"Konsensuspapier von Experten aus 50 europäischen und internationalen Kardiologen-Zentren beschreibt zentrale Barrieren und Strategien zur besseren Implementierung von HF-Behandlung in der Praxis.",
     result:"Kernaussagen: Nur 25–50 % der HF-Patienten erhalten leitliniengerechte Medikation; Lücke zwischen Evidenz und Praxis besonders in Südosteuropa und bei älteren Patienten größer. Empfehlungen: Spezialisierte HF-Clinics, Task-Sharing mit Pflegekräften, strukturierte Nachsorge, digitale Monitoring-Tools.",
     transfer:"55 Zentren in Deutschland, Österreich, Schweiz; direkt auf deutsche Strukturen übertragbar"
+  },
+  {
+    journal:"J Am Heart Assoc", year:"2026", pmid:"43158160",
+    author:"Lalani C et al.", pubdate:"18.12.2026",
+    added:"09.12.2026", doi:"10.1161/JAHA.126.050720",
+    pubtype:["Journal Article", "Comparative Study"], errata:[],
+    title:"Bioadaptor-Stent senkt Zielläsionen-Versagen auch bei US-Patienten gleich wie in Schweden",
+    sum:"Nachdem Studien zur Effektivität von Medizinprodukten häufig außerhalb der USA durchgeführt werden, wurde untersucht, ob die schwedische INFINITY-SWEDEHEART-Studie zum DynamX-Bioadaptor-Stent versus Drug-Eluting-Stent auf US-amerikanische Patienten mit koronarer Artery-Disease übertragbar ist.",
+    result:"Bei 2.399 Probanden der schwedischen Studie und 1.283.604 geeigneten US-Patienten aus einem Katheter-Register zeigte sich nach Gewichtung auf US-Population für den Bioadaptor eine geschätzte Zielläsionen-Versagen-Rate von 2,35% versus 3,59% beim Drug-Eluting-Stent (absolute Risikodifferenz −1,25 Prozentpunkte, p&lt;0,001 für Nichtunterlegenheit). Trotz unterschiedlicher Patientenzusammensetzung (US-Kohorte jünger, mehr Diabetes und Adipositas) blieben die Behandlungseffekte vergleichbar.",
+    transfer:"USA-Daten aus großem Katheter-Register; Übertragbarkeit von europäischen RCT-Ergebnissen auf US-Versorgung nachgewiesen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2481,7 +2491,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "24.12.2026";
+const ZUL_STAND = "25.12.2026";
 const ZUL_EIGENE = 19;
 const ZUL_GUTACHTEN = 5;
 const ZUL_ZULASSUNG = 5;
