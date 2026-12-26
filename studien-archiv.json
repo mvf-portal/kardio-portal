@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43241103",
+  "journal": "Heart",
+  "year": "2026",
+  "author": "Jung MH et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/heartjnl-2026-328513",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea, nationale Versicherungsdaten, vergleichbare strukturierte Versorgung",
+  "title": "Stoffwechselerkrankungen der Leber erhöhen Hypertrophie-Kardiomyopathie-Risiko",
+  "sum": "Südkoreanische Kohortenstudie mit 4,4 Mio. Patienten zur Assoziation zwischen Fettlebererkrankung und neu diagnostizierter Hypertrophie-Kardiomyopathie (HCM) über 9,3 Jahre.",
+  "result": "Metabolisch-assoziierte Fettleber (MASLD) zeigte die stärkste Assoziation mit HCM-Risiko (HR 1,74; 95%-KI 1,60–1,88), gefolgt von alkoholbedingter Fettleber (HR 1,44) und gemischter Alkohol-Fettleber (HR 1,37). Nach Adjustierung für BMI blieb MASLD signifikant (HR 1,42; 95%-KI 1,29–1,57). Mendelian-Randomisation bestätigte die Assoziation (OR 1,93; 95%-KI 1,21–3,08).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43234290",
+  "journal": "Am J Cardiol",
+  "year": "2026",
+  "author": "Malik T et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.amjcard.2026.12.031",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Malaysia, Southeast-Asian-Setting, Übertragbarkeit auf strukturschwache deutsche Flächenregionen limitiert",
+  "title": "Mobile-Health-App verbessert Lebensqualität und Therapietreue bei Herzinsuffizienz",
+  "sum": "Randomisierte kontrollierte Studie (n=162) in Malaysia zur Effektivität der CareAide®-App auf gesundheitsbezogene Lebensqualität (HRQoL) gemessen mit EQ-5D-5L und AQoL-6D über 6 Monate bei chronischer Herzinsuffizienz im ambulanten Setting.",
+  "result": "EQ-5D-5L-Score war bei App-Intervention höher (adjustierte Differenz 0,156; 95%-KI 0,089–0,223; p<0,05). AQoL-6D-Scores unterschieden sich nicht signifikant (1,36; 95%-KI −3,50–6,21). Medikamentenadhärenz (8-Item Morisky Scale) war in der Interventionsgruppe höher (adjustierte Differenz 1,34; 95%-KI 0,78–1,91). Kohort war 74% männlich, 51% ≥60 Jahre.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43226081",
+  "journal": "Cardiovasc Res",
+  "year": "2026",
+  "author": "Wu H et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1093/cvr/cvag290",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Grundlagenarbeit Deutschland (Heidelberg, Göttingen), mechanistisch kohärent zu klinischem Zielstruktur",
+  "title": "Mechanotransduktion via Piezo1 treibt Vorhofsfibrose und Vorhofflimmern",
+  "sum": "Experimentelle Studie in Knockout-Mäusen und humanen atrialen Fibroblasten zur Rolle des Mechanosensors Piezo1 im Vorhofs-Remodeling unter Druckbelastung, mit RNA-Sequenzierung und Validierung in atrialen Gewebeproben von Vorhofflimmer-Patienten.",
+  "result": "Mechanische Dehnung atrialer Fibroblasten aktiviert Piezo1-abhängige TGF-β2-Sekretion durch ATF4-Transkriptionsregulation. Bei TAC-induzierter Druckbelastung zeigten Wildtyp-Mäuse erhöhte Piezo1-Expression in Fibroblasten und frühe Fibrose, während Piezo1-Knockout in Fibroblasten diese Effekte reduzierte. Single-Cell-RNA-Seq und Vorhofgewebe von Vorhofflimmer-Patienten bestätigten erhöhte ATF4/TGF-β2. Stretch-konditioniertes Medium verstärkte profibrotische Aktivität, vermindert durch TGF-β2-Knockdown.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43223656",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Ibrahim N et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1136/openhrt-2026-004355",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Single-Center-Daten, Jahreszeit-Effekte klimaabhängig, begrenzte Übertragbarkeit",
+  "title": "Saisonale Muster bei akuter Myokarditis: Winter schwerer, Frühling milder",
+  "sum": "Retrospektive Analyse von 315 Patienten mit CMR-bestätigter akuter Myokarditis über 21 Jahre zur Assoziation zwischen Jahreszeit und klinisch-radiologischen Phänotypen.",
+  "result": "Frühjahr/Sommer zeigten höhere CMR-Fallzahlen (57,1%), aber Herbst/Winter präsentierte sich klinisch schwerer: höhere Anforderung für kardiale Unterstützungsmaßnahmen (5,5% vs. 1,1%, p=0,042), erhöhtes BNP (324 vs. 104 ng/L, p=0,0091) und reduzierter globaler longitudinaler Strain (−12,8% vs. −14,0%, p=0,046). MACE-Raten unterschieden sich über 2,4 Jahre Follow-up nicht (p>0,05).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43223654",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Witvrouwen I et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1136/openhrt-2026-004549",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, vergleichbares Versicherungssystem, spezialisierte Schwangerschafts-Kardiologie",
+  "title": "Schwangerschaft bei Aortenisthmusstenose: langfristig sicher, strukturelle Remodellierung nachweisbar",
+  "sum": "Kanadische prospektive Kohortenstudie von 88 Schwangerschaften in 53 Frauen mit Aortenstenose vs. 28 nulliparen Kontrollen zur kardiovaskulären und schwangerschafts-spezifischen Morbidität und strukturellen Langzeitfolgen.",
+  "result": "Kardiale Ereignisse in 2% der Schwangerschaften (n=88), Gestationshypertonie in 16%, Präeklampsie in 5%. Keine mütterlichen Todesfälle. Nach medianem Follow-up von 28 Monaten höhere Reinterventionsraten für Aortenisthmusstenose bei zuvor schwangeren Frauen (28% vs. 4%, p=0,008) und größere aufsteigende Aorta (30,4±4,6 vs. 27,4±5,0 mm, p=0,028) sowie größere Sinusse of Valsalva (32,4±5,4 vs. 28,7±4,5 mm, p=0,014).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43222526",
+  "journal": "Circulation",
+  "year": "2026",
+  "author": "Fang Y et al.",
+  "pubdate": "22.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1161/CIRCULATIONAHA.125.074772",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA-basierte Grundlagenarbeit, Mechanismus mit erkennbarem klinischen Weg",
+  "title": "RNA-Modifikationen als Regulatoren der Herz-Kreislauf-Pathophysiologie",
+  "sum": "Übersichtsarbeit zu >170 bekannten RNA-Modifikationen (m6A, Pseudouridin u.a.) und deren Rollen in endothelialen Zellen, Myozyten und Fibroblasten bei Atherosklerose, Herzinfarkt, Hypertrophie und Herzinsuffizienz, mit Perspektiven für Biomarker und Therapeutika.",
+  "result": "RNA-Modifikationen werden durch Writer-, Reader- und Eraser-Enzyme dynamisch reguliert und ermöglichen schnelle Genexpressions-Reprogrammierung unter Stress, metabolischen Reizen und Inflammation. Zelltyp-spezifisches Remodeling dieser Marken ist mit Atheroprogression, myokardialer Fibrose und Herzversagen assoziiert. Epitrannskriptomische Pathways könnten für Biomarker-Entwicklung, Risikostratifikation und RNA-basierte oder Smallmolecule-Therapien nutzbar gemacht werden.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43237134",
   "journal": "Circ Heart Fail",
   "year": "2026",
