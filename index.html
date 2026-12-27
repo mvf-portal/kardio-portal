@@ -2227,7 +2227,7 @@
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
       <div class="studies-claim">Herz und Kreislauf - Forschung, Klinik und Versorgung</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird in 44 Kernzeitschriften des Fachs - klinische Studien ebenso wie Grundlagenforschung. Ausgewählt wird nach Bedeutung für die Behandlung in Deutschland.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird in 44 Kernzeitschriften des Fachs - klinische Studien ebenso wie Grundlagenforschung. Ausgewählt wird nach Bedeutung für die Behandlung in Deutschland.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2340,14 +2340,14 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 01 — Deutschsprachig: Kardiologie
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=kardio-hub&utm_medium=referral&utm_campaign=kardio-portal", b:0},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=kardio-hub&utm_medium=referral&utm_campaign=kardio-portal", b:0},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED).", t:"portal", u:"https://www.egms.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
   {c:"deutsch", n:"Deutsche Gesellschaft für Kardiologie (DGK)", de:1, d:"Fachgesellschaft: Pocket-Leitlinien, Positionspapiere, Zertifizierung von Herzzentren und Chest-Pain-Units.", t:"live", u:"https://dgk.org/?s=%s"},
   {c:"deutsch", n:"Deutsche Herzstiftung", de:1, d:"Herausgeberin des Deutschen Herzberichts: Versorgungszahlen zu Herzinfarkt, Herzinsuffizienz, Rhythmusstörungen und Herzchirurgie.", t:"live", u:"https://www.herzstiftung.de/suche?tx_solr%5Bq%5D=%s"},
   {c:"deutsch", n:"Deutsches Zentrum für Herz-Kreislauf-Forschung (DZHK)", de:1, d:"Verbund der Gesundheitsforschungszentren: Kohorten, klinische Studien, translationale Projekte.", t:"portal", u:"https://dzhk.de/"},
-  {c:"deutsch", n:"DGTHG – Thorax-, Herz- und Gefäßchirurgie", de:1, d:"Jahresstatistik der Herzchirurgie in Deutschland: Eingriffszahlen, Verfahren, Ergebnisse.", t:"live", u:"https://www.dgthg.de/?s=%s"},
+  {c:"deutsch", n:"DGTHG, Thorax-, Herz- und Gefäßchirurgie", de:1, d:"Jahresstatistik der Herzchirurgie in Deutschland: Eingriffszahlen, Verfahren, Ergebnisse.", t:"live", u:"https://www.dgthg.de/?s=%s"},
   {c:"deutsch", n:"Deutsches Ärzteblatt", de:1, d:"Übersichts- und Originalarbeiten zur kardiologischen Versorgung in Deutschland.", t:"portal", u:"https://www.aerzteblatt.de/"},
   {c:"deutsch", n:"BZgA", de:1, d:"Materialien und Evaluationen zu Bewegung, Rauchstopp und Bluthochdruck-Prävention.", t:"live", u:"https://www.bzga.de/suche/?tx_solr%5Bq%5D=%s"},
 
@@ -2362,7 +2362,7 @@ const DB = [
   {c:"biblio", n:"APA PsycInfo", d:"Psychologie, psychische Gesundheit & Verhaltenswissenschaften.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
 
   // 03 — Systematische Reviews & Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
@@ -2375,41 +2375,41 @@ const DB = [
   {c:"daten", n:"Global Burden of Disease (IHME)", d:"Krankheitslast im Ländervergleich, mit Zeitreihen und Risikofaktorenzerlegung.", t:"portal", u:"https://www.healthdata.org/research-analysis/gbd"},
 
   // 05 — Leitlinien, DMP & Qualitätssicherung
-  {c:"leitlinien", n:"ESC Clinical Practice Guidelines", d:"Europäischer Referenzstandard – Herzinsuffizienz, Vorhofflimmern, ACS, Klappen, Prävention.", t:"live", u:"https://www.escardio.org/search?q=%s"},
+  {c:"leitlinien", n:"ESC Clinical Practice Guidelines", d:"Europäischer Referenzstandard, Herzinsuffizienz, Vorhofflimmern, ACS, Klappen, Prävention.", t:"live", u:"https://www.escardio.org/search?q=%s"},
   {c:"leitlinien", n:"Nationale VersorgungsLeitlinien", de:1, d:"NVL Chronische KHK und NVL Herzinsuffizienz, mit Modulen zu Diagnostik, Therapie und Koordination.", t:"portal", u:"https://www.leitlinien.de/"},
   {c:"leitlinien", n:"AWMF-Leitlinienregister", de:1, d:"Alle deutschen Fachleitlinien mit Evidenzklasse und Gültigkeit.", t:"portal", u:"https://register.awmf.org/de/suche"},
-  {c:"leitlinien", n:"AHA/ACC Guidelines", d:"US-Leitlinien; nützlich, wo sie von den europäischen abweichen – etwa bei Grenzwerten und Zeitfenstern.", t:"portal", u:"https://www.acc.org/Guidelines"},
+  {c:"leitlinien", n:"AHA/ACC Guidelines", d:"US-Leitlinien; nützlich, wo sie von den europäischen abweichen, etwa bei Grenzwerten und Zeitfenstern.", t:"portal", u:"https://www.acc.org/Guidelines"},
   {c:"leitlinien", n:"Gemeinsamer Bundesausschuss (G-BA)", de:1, d:"DMP Koronare Herzkrankheit, Richtlinien zur Herzinsuffizienz-Versorgung, Nutzenbewertungen.", t:"portal", u:"https://www.g-ba.de/"},
   {c:"leitlinien", n:"IQTIG", de:1, d:"Externe Qualitätssicherung: Herzchirurgie, Koronarangiographie und PCI, Schrittmacher und Defibrillatoren.", t:"portal", u:"https://iqtig.org/"},
 
   // 06 — Institutionen & Gesundheitspolitik (international)
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
 
   // 07 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 08 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
   // 09 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2647,7 +2647,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2701,7 +2701,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3179,7 +3179,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4357,7 +4357,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4399,13 +4399,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4643,7 +4643,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4852,7 +4852,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4863,11 +4863,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
