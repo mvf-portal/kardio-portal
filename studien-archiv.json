@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43242299",
+  "journal": "Eur J Heart Fail",
+  "year": "2026",
+  "author": "Abdin A et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1093/ejhf/xuag364",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche und europäische Autoren, vergleichbare ICD-Indikationen und Leitlinien; unmittelbar anwendbar auf deutsches System.",
+  "title": "Leitfaden zur individuellen ICD-Auswahl: von transvenös bis leadless",
+  "sum": "Europäischer Expertenkonsens zur Auswahl von ICD-Systemen (transvenös, subkutan, extravaskular, CRT-D, Wearable, modular, leadless) basierend auf klinischen Faktoren, Langzeiterfordernissen und Shared Decision Making.",
+  "result": "Strukturierter Rahmen für Systemauswahl je nach: arrhythmisches Substrat, aktuelle und erwartete Schrittmacher-Anforderungen, CRT-Kandidatur, Infektionsrisiko, Venenaccess, Alter, Komorbiditäten, Lebensdauer-Hardware-Belastung. Bestonung: Anticipation of future needs, Minimierung von Lead-Burden, Integration von Patient-Präferenzen in wiederholten Follow-ups, Neuausrichtung bei Ersatz oder Revisionen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241953",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Kadhim H et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/openhrt-2026-004634",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Schwedische nationale Register, vergleichbar mit deutschem Versicherungssystem und Dokumentationsstandards.",
+  "title": "Antikoagulanzien-Absetzen bei Vorhofflimmern erhöht Mortalität und Schlaganfallrisiko deutlich",
+  "sum": "Schwedische Registerstudie mit 68.277 Patienten mit nicht-valvulärem Vorhofflimmern, die Mortalität, Schlaganfall und Blutungsrisiken nach Absetzen der oralen Antikoagulation dokumentierte.",
+  "result": "Bei kurzfristigem Absetzen (≤28 Tage) mit vorangehenden Ereignissen: Mortalität 156,3 vs. 86,2 pro 100 Behandlungsjahre, ischämischer Schlaganfall 9,6 vs. 5,0, schwere Blutung 23,6 vs. 8,9. Bei Langzeit-Absetzen (>28 Tage) mit vorangehenden Ereignissen: Mortalität 35,2 vs. 16,1, ischämischer Schlaganfall 3,5 vs. 2,8, schwere Blutung 3,8 vs. 1,7. Krebsdiagnose, intrakranielle Blutung und neu aufgetretene Anämie vor Absetzen waren prädiktiv für prolongierte Unterbrechung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241951",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Shi H et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/openhrt-2026-004522",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China - Mechanismus und Sicherheitsprofil sind populationsunabhängig; Effektivität auf mitzventrikuläre Obstruktion ist seltene Indikation.",
+  "title": "Mavacamten lindert Mitzventrikuläre Obstruktion und verbessert Symptome bei Kardiomyopathie",
+  "sum": "Chinesische Echtdaten-Studie bei 72 Patienten mit symptomatischer hypertrophischer Kardiomyopathie mit Mitzventrikulärer Obstruktion unter Mavacamten-Therapie über 48 Wochen.",
+  "result": "Ruhe-Mitzventrikuläre Gradienten fielen von 43,33±19,06 auf 22,20±14,07 mmHg, Valsalva-provozierte von 56,08±17,16 auf 33,23±17,02 mmHg. 75 % der Patienten erreichten Verbesserung um mindestens eine NYHA-Klasse. Troponin T und NT-proBNP sanken deutlich. Nur 2 Patienten hatten transiente LVEF <50 %, die sich nach Therapiepause erholte. Keine schwerwiegenden Sicherheitsbedenken.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43230675",
+  "journal": "Circ Arrhythm Electrophysiol",
+  "year": "2026",
+  "author": "Navarro-Garcia JA et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1161/CIRCEP.126.015432",
+  "pubtype": [
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Grundlagenforschung mit klarem translationalem Pfad (CKD-induziertes VHF) zur therapeutischen Intervention mit Modulation des Ca²⁺-Handling.",
+  "title": "RyR2-Stabilisierung verhindert Vorhofflimmern bei chronischer Niereninsuffizienz",
+  "sum": "Experimentelle Studie der Mechanismen, durch die chronische Niereninsuffizienz Vorhofflimmern auslöst, und wie Phosphomimetic-Stabilisierung des Ryanodin-Rezeptors 2 (RyR2) an Serine 2367 diesen Prozess blockiert.",
+  "result": "Phosphomimetic-modifizierte RyR2-Stabilisierung schützt vor Vorhofflimmern-Induktion durch chronische Nierenerkrankung in Tiermodellen, offenbar durch Reduktion diastolischen Ca²⁺-Lecks und verminderter ektoper Aktivität. Zielprotein und Mechanismus identifiziert.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43223300",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "Antiochos P et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135175",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz - Vergleich europäisches mit zentralasiatischem System; methodisch für Risikoadjustierung in Versorgungsvergleichen relevant.",
+  "title": "Jüngere Herzinsuffizienz-Patienten in Zentralasien, aber höhere Sterblichkeit im mittleren Alter",
+  "sum": "Vergleichende Kohortenstudie von 1.746 Herzinsuffizienz-Patienten in Bishkek (n=538) und Lausanne (n=1.208), die Unterschiede in Alter und Sterblichkeit nach Bevölkerungsstruktur analysierte.",
+  "result": "Mittleres Alter: 63,8 Jahre (Bishkek) vs. 78,8 Jahre (Lausanne). Von dieser 15-Jahres-Differenz erklärte die Bevölkerungsaltersstruktur 6,2 Jahre. Im Alter 55 Jahre betrug die Excess-Mortalität 20,1 Prozentpunkte in Bishkek vs. 8,9 in Lausanne (Differenz 11,3; KI 2,8–19,0). Ein-Jahres-Mortalität war 6,6× (Kyrgyzstan) bzw. 4,4× (Schweiz) höher als national erwartet. Bishkek-Patienten hatten häufiger reduzierte Auswurffraktion, Mitralsstenose und Aortenklappeninsuffizienz.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43220055",
+  "journal": "Cardiovasc Res",
+  "year": "2026",
+  "author": "Khanna S et al.",
+  "pubdate": "19.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1093/cvr/cvag288",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA - Evidenzgrundlage ist bevölkerungsunabhängig; pathophysiologische Integrationsstrategie grundlagen-orientiert für internationale Anwendung.",
+  "title": "Plaquemorphologie allein erklärt nicht Kammerflimmern – Mehrdomänen-Risikostratifizierung erforderlich",
+  "sum": "Systematische Übersicht über Pathophysiologie des Herzinfarkt-bedingten plötzlichen Herztods, die zeigt, dass neben Plaquevulnerabilität auch Thrombogenität, myokardiale Narben, Fibrose und Erregungsleitungsheterogenität entscheidend sind.",
+  "result": "CAD-related SCD reflektiert Interaktion zwischen Plaque-Biologie, systemischer Thrombogenität und myokardialer Anfälligkeit. Plaque-Ruptur dominiert bei Thrombose (aber nicht in allen Fällen), während Plaque-Erosion und kalzifizierte Knoten Minderheit ausmachen. Plaque-Morphologie allein erklärt nicht, wer Arrhythmien und SCD entwickelt. Bildgebungs- und KI-basierte Strategien zur integrierten Risikoschichtung sind im Aufbau.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241103",
   "journal": "Heart",
   "year": "2026",
