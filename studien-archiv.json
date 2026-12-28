@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43243169",
+  "journal": "Am J Cardiol",
+  "year": "2026",
+  "author": "Kamel I et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1016/j.amjcard.2026.12.034",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; Sicherheitsvorteil Finerenon übertragbar, Mortalitätsassoziation durch Confounder begrenzt.",
+  "title": "Finerenon senkt Hyperkaliämie und Herzinsuffizienz-Exazerbationen gegenüber Spironolakton",
+  "sum": "Propensity-matched Kohortenstudie aus TriNetX-Netzwerk mit 787 HFpEF-Patienten mit CKD und Typ-2-Diabetes pro Gruppe, initiiert mit Finerenon oder Spironolakton ab Juli 2021, Follow-up bis 365 Tage.",
+  "result": "Bei 1-Jahr-Follow-up: Spironolakton vs. Finerenon zeigte erhöhte Hazard Ratios für Hyperkaliämie (1,50; 95%-KI 1,10–2,06; p=0,011), akutes Nierenschaden (1,39; 1,11–1,73; p=0,004) und Herzinsuffizienz-Exazerbationen (1,26; 0,96–1,66; p=0,09). Mortalität zeigte implausibel großen Unterschied (HR 2,30; motiviert randomisierte Vergleichsstudie).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43234166",
+  "journal": "Heart Rhythm",
+  "year": "2026",
+  "author": "Nademanee K et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1016/j.hrthm.2026.12.029",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Klinische Fallserie internationaler Zentren; Mechanismus-Verständnis für seltene genetische Kardiomyopathie.",
+  "title": "FLNC-Kardiomyopathie: Substrat-gerichtete Ablation reduziert Arrhythmien nachhaltig",
+  "sum": "Fallserie von 3 Patienten mit pathogenen FLNC-Varianten und malignen Ventrikelarrhythmien; multimodale Bildgebung (Kardio-MRT, elektrophysiologisches Imaging, hochauflösendes Mapping) und substrate-gerichtete Ablation.",
+  "result": "Alle Patienten zeigten überwiegend subepikardiale basallaterale LV-Fibrose mit führenden electrophysiologischen Anomalien (verzögerte Leitung, abnormale Elektrogramme, leitfähige Kanäle mit Figure-of-Eight-Reentry). Ablation machte klinische VT in allen Fällen nicht induktiv; Patient 1 arrhythmie-frei 30 Monate, Patient 2 Rezidiv nach 9 Monaten, dann >6 Monate frei; Patient 3 ein Rezidiv nach 10 Monaten, dann >12 Monate ereignisfrei.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43192818",
+  "journal": "Int J Cardiol",
+  "year": "2027",
+  "author": "von Scheidt F et al.",
+  "pubdate": "01.03.2027",
+  "added": "15.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135148",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten; erklärt Versorgungslücke bei Erwachsenen mit Herzfehler.",
+  "title": "Angeborene Herzfehler: Niedriges Risikoprofil bei höherer Schlaganfallrate",
+  "sum": "Deutsche Kohortenstudie mit Versicherungsdaten von >35.000 Erwachsenen mit angeborenen Herzfehlern und Arteriosklerose; Vergleich mit alters- und geschlechtsgematched Patienten ohne Herzfehler.",
+  "result": "Patienten mit angeborenen Herzfehlern hatten trotz günstigerem kardiovaskulärem Risikoprofil (niedrigere Raten für Adipositas, Rauchen, Diabetes) höhere MACE-Rate (65,1% vs. 59,6%), getrieben durch Schlaganfall, nicht Herzinfarkt. Mittleres Alter bei Ereignissen 72,0 ± 15,1 vs. 74,0 ± 13,2 Jahre.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43186941",
+  "journal": "Int J Cardiol",
+  "year": "2027",
+  "author": "Lauridsen C et al.",
+  "pubdate": "01.03.2027",
+  "added": "14.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135147",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavisches Versicherungssystem; Befund zur Geschlechtergerechtigkeit übertragbar auf Deutschland.",
+  "title": "Frauen bei Herzinfarkt-Prävention unterdiagnostiziert, trotz besserer Prognose",
+  "sum": "Dänische Registerstudie von 1,47 Millionen Menschen 50–80 Jahre ohne bekannte KHK, 10-Jahre Follow-up zur Nutzung von Diagnostik (CCTA, funktionelle Tests, ICA) und MACE-Risiko stratifiziert nach Geschlecht.",
+  "result": "Frauen erhielten weniger funktionelle Tests und invasive Angiographien als Männer (z. B. 70–80 Jahre: ICA 7,7% vs. 12,2%), trotz konsistent niedrigerem MACE-Risiko in allen Altersgruppen (z. B. 50–59 Jahre: 4,6% vs. 8,9%). CCTA-Nutzung ähnlich oder leicht höher bei Frauen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43171310",
+  "journal": "ESC Heart Fail",
+  "year": "2026",
+  "author": "Morais H et al.",
+  "pubdate": "11.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1093/eschf/xvag309",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Perspektive; übertragbar auf deutsches DMP-System und Verordnungsfähigkeit.",
+  "title": "Adipositas-Medikamente in der Herzinsuffizienz-Therapie: GLP-1-Rezeptoragonisten und SGLT2-Hemmer als Kardio-Protektiva",
+  "sum": "Narratives Review zur Rolle von Adipositas-Pharmakotherapie (GLP-1-RA und SGLT2-Hemmer) in der Herzinsuffizienz-Versorgung.",
+  "result": "GLP-1-Rezeptoragonisten und SGLT2-Hemmer zeigen kardioprotektive Effekte jenseits ihrer Effekte auf Gewicht und Blutzucker: reduzierte Herzinsuffizienz-Hospitalisierungen, verbesserte Ejektionsfraktion, verringerte Sterblichkeit über mehrere randomisierte Studien. Diese Substanzklassen werden zunehmend als Standardtherapie auch bei nicht-diabetischen Patienten mit Herzinsuffizienz und Adipositas eingesetzt.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43145985",
+  "journal": "Europace",
+  "year": "2026",
+  "author": "Prüser M et al.",
+  "pubdate": "02.12.2026",
+  "added": "07.12.2026",
+  "doi": "10.1093/europace/euag340",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsches Forscherteam (Heidelberg, Göttingen); pathophysiologisches Fundament für klinische Entwicklung eines intranasal anwendbaren Antiarrhythmikums.",
+  "title": "Etripamil kombiniert Klasse-I- und III-Antiarrhythmika-Wirkung gegen Vorhofflimmern",
+  "sum": "Mechanistische Grundlagenstudie mit Ionenkanal-Screening, Patch-Clamp-Elektrophysiologie in humanem Vorhofgewebe und Tissue-Modellierung zur Charakterisierung von Etripamils Effekt auf atriale Ionenkanäle.",
+  "result": "Etripamil zeigte neben L-Typ-Ca²⁺-Kanal-Hemmung (31% ± 2,9%) potente Hemmung mehrerer atrialer K⁺-Kanäle (Kv1.5: 74% ± 4,3%; KCNQ1/KCNE1: 71% ± 2,0%) und NaV1.5 (59% ± 8,5%). In Vorhofzellen von Patienten mit Vorhofflimmern und normaler EF bewirkte Etripamil Klasse-I- und III-Effekte mit Verlängerung der Aktionspotentialdauer und Dämpfung der Erregbarkeit; Tissue-Simulationen zeigten Re-Entry-Suppression.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242299",
   "journal": "Eur J Heart Fail",
   "year": "2026",
