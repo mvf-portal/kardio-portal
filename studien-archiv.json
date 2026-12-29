@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43245218",
+  "journal": "EuroIntervention",
+  "year": "2026",
+  "author": "Ren K et al.",
+  "pubdate": "21.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.4244/EIJ-D-26-00786",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Einarm-Design, internationale Studie; Ergebnisse unterstützen transkatheter-basierte Verfahren für Hochrisikopatienten.",
+  "title": "Transkatheter-Trikuspidalklappenreparatur: 89 % der Patienten mit Rückgang der Regurgitation",
+  "sum": "Eine prospektive Einarm-Studie untersuchte Sicherheit und Wirksamkeit des DragonFly-T-Systems zur perkutanen Trikuspidalklappenreparatur bei 52 Patienten mit schwerer sekundärer Trikuspidalisuffzienz (≥3+).",
+  "result": "Bei 50 Patienten (96,2 %) gelang die erfolgreiche Implantation. Die Trikuspidalisuffzienz sank bei 89,8 % der Patienten um mindestens eine Graduierung; 69,3 % zeigten nach 12 Monaten noch höchstens moderate Insuffizienz. Die funktionale Kapazität verbesserte sich erheblich: 89,7 % erreichten NYHA-Klasse I/II. Die Lebensqualität stieg signifikant um 31,8 Punkte (p<0,001), die Rate schwerwiegender Nebenereignisse betrug 5,8 % bei 12 Monaten.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43245217",
+  "journal": "EuroIntervention",
+  "year": "2026",
+  "author": "Kobari Y et al.",
+  "pubdate": "21.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.4244/EIJ-D-26-00807",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japanische und europäische Zentren; vergleichbare interventionelle Versorgungsstrukturen.",
+  "title": "Linksatriales Verschlussverfahren: Klinisches Risikoscore verbessert Schichtung bei HochRisiko-Patienten",
+  "sum": "Im OCEAN-LAAC-Register wurden 2.031 Patienten zur Ohrverschlussbewertung nach Trial-Phänotypen und mittels eines klinischen 4-Punkte-Risikomaßstabs (Anämie, niedriges Albumin, Gebrechlichkeit, Funktionseinschränkung) stratifiziert; Primärer Endpunkt war Sterblichkeit, Schlaganfall oder Blutung über 3 Jahre.",
+  "result": "1.673 (82,4 %) waren CLOSURE-AF-ähnlich, 358 (17,6 %) CHAMPION-AF-ähnlich. CLOSURE-AF-Patienten hatten höhere 3-Jahres-Inzidenz des Primärendpunktes (38,1 % vs. 23,7 %; adjustierte HR 1,36, 95%-KI 1,01–1,78; p=0,044). Innerhalb der CLOSURE-AF-Gruppe zeigte das Klinische-Marker-Modell höhere Diskriminationskraft als das konventionelle Risikomodell (C-Index: 0,651 vs. 0,523). Die Low-Risk-Gruppe hatte vergleichbare Ergebnisse wie CHAMPION-AF-Patienten, die High-Risk-Gruppe eine signifikant höhere adjustierte HR von 2,07 (95%-KI 1,42–3,02; p<0,001) für den Primärendpunkt.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244557",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "year": "2026",
+  "author": "Fortuni F et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1093/ehjci/jeag384",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italienische Universitätsklinik, europäische Richtlinien, direkt auf deutsche Echokardiographie-Praxis übertragbar.",
+  "title": "HFrEF-Diagnostik: 2025-ASE-Kriterien reklassifizieren Patienten und verbessern funktionale Stratifizierung",
+  "sum": "Retrospektive Auswertung von 700 stabilen HFrEF-Patienten zur Konkordanz zwischen 2025- und 2016-Kriterien der diastolischen Dysfunktion und deren prognostisches Differenzierungsvermögen; Primärer Endpunkt: Sterblichkeit oder HF-Hospitalisierung.",
+  "result": "Nach 2025-Kriterien: 14 % keine DD, 31 % Grad 1, 38 % Grad 2, 17 % Grad 3. Nach 2016-Kriterien: 49 % Grad 1, 19 % Grad 2, 32 % Grad 3. Reklassifizierung bei 33 % (κ=−0,322, p<0,001). Mit 2025-Klassifikation korrelierten höhere DD-Grade mit älterem Alter, fortgeschrittenerer NYHA-Klasse, höherem NT-proBNP und kürzerer 6-Minuten-Gehstrecke (p<0,001). Gehstrecke sank progressiv über alle 2025-Kategorien (p<0,001), 2016-Kriterien unterschieden Grad 2 und 3 nicht (p=0,277). Nach mittlerem Follow-up von 41 Monaten erreichten 293 Patienten den Primärendpunkt; Grad 2 und 3 DD waren mit vergleichbarer Diskriminationskraft Prädiktoren.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244549",
+  "journal": "Eur Heart J Cardiovasc Imaging",
+  "year": "2026",
+  "author": "Donal E et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1093/ehjci/jeag383",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Französische und italienische Universitätszentren; grundsätzliche Warnung gilt für alle Echokardiographie-Labore einschließlich Deutschland.",
+  "title": "HCM-Screening mittels KI: Warnsignal ist keine Diagnose – kritische Bewertung erforderlich",
+  "sum": "Editorials-/Viewpoint-Artikel zur kritischen Rethinking von hypertrophischer Kardiomyopathie-Screening in Routine-Echokardiographie bei Verwendung von künstlicher Intelligenz; warnt vor unkritischer Übernahme von KI-Flaggen.",
+  "result": "KI-generierte Warnsignale dürfen nicht ohne weitere klinische und bildgebende Validierung als diagnostisch angesehen werden. Eine kritische ärztliche Bewertung, Bestätigung durch spezialisierte kardiovaskuläre Bildgebung und genetische Testung bleiben essentiell. Automatisierte Flaggen können zu Überdiagnose und unnötigen Kaskadenuntersuchungen führen, wenn sie nicht durch strukturierte, spezialisierte Bewertung ergänzt werden.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43244524",
+  "journal": "Eur J Heart Fail",
+  "year": "2026",
+  "author": "van Veldhuisen DJ et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1093/ejhf/xuag354",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländische Multicenter-Studie, Versicherungssystem ähnlich Deutschland.",
+  "title": "Herzinsuffizienz: Niedrig-Dosis-Digitalis zeigt keinen Geschlechtsvorteil bei Frauen",
+  "sum": "In der randomisierten DECISION-Studie wurden 1.001 HFrEF-Patienten (28 % Frauen) zur Wirkung von Niedrig-Dosis-Digoxin (0,5–0,9 ng/ml) auf Verschlechterung der HI und kardiovaskulären Tod über 3 Jahre untersucht, stratifiziert nach Geschlecht.",
+  "result": "Frauen waren jünger (71 vs. 73 Jahre), hatten höhere EF (34 vs. 33 %) und weniger Vorhofflimmern (23 vs. 32 %). Primärendpunkt bei Frauen: 14,1 vs. 19,7 Ereignisse/100 Patientenjahre unter Digoxin vs. Placebo (RR 0,71, 95%-KI 0,38–1,32); bei Männern 16,3 vs. 19,2 (RR 0,85, 95%-KI 0,63–1,14; p=0,610). Frauen benötigten niedrigere Digoxin-Dosen, Serum-Konzentrationen waren vergleichbar. Kardiovaskuläre Hospitalisierungen tendenziell häufiger bei Frauen unter Digoxin, Nebenwirkungen sonst vergleichbar.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43198886",
+  "journal": "Int J Cardiol",
+  "year": "2027",
+  "author": "Bonanni F et al.",
+  "pubdate": "01.03.2027",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135161",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Italienische multizentrische Perspektive mit europäischen Standards; Leitlinien-Prinzipien auf deutsches Gesundheitssystem übertragbar.",
+  "title": "Genetische Testung bei pädiatrischen Kardiomyopathien: Klinische und psychosoziale Implikationen",
+  "sum": "Übersichtsarbeit zu klinischen, ethischen und psychosozialen Aspekten der genetischen Testung in diagnostischen, prädiktiven, reproduktiven und populationsgestützten Settings bei Kindern mit Kardiomyopathien aus italienischer Perspektive; Fokus auf multidisziplinäre Strategien.",
+  "result": "Empfohlen wird ein individualiserter, familienorientierter Ansatz unter Berücksichtigung von altersabhängiger Penetranz, variabler Expressivität, unsicherer Genotyp-Phänotyp-Korrelation, begrenzter therapeutischer Handlbarkeit und psychosozialen Konsequenzen. Genetische Testung kann Ätiologie klären, syndromische oder metabolische Störungen aufdecken, Prognose informieren, Kaskadenscreening ermöglichen und bei nicht betroffenen Risiko-Minderjährigen unnötige Nachverfolgung vermeiden. Empfohlen wird Shared Decision-Making unter Respekt der wachsenden Autonomie des Kindes. Genomisches Neugeborenen-Screening bleibt auf sorgfältig kuratierte Gen-Erkrankungs-Assoziationen beschränkt.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43243169",
   "journal": "Am J Cardiol",
   "year": "2026",
