@@ -2415,68 +2415,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "30. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur J Heart Fail", year:"2026", pmid:"43244524",
-    author:"van Veldhuisen DJ et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1093/ejhf/xuag354",
+    journal:"Circ Arrhythm Electrophysiol", year:"2026", pmid:"43252948",
+    author:"Migliore F et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1161/CIRCEP.126.015418",
     pubtype:["Journal Article"], errata:[],
-    title:"Herzinsuffizienz: Niedrig-Dosis-Digitalis zeigt keinen Geschlechtsvorteil bei Frauen",
-    sum:"In der randomisierten DECISION-Studie wurden 1.001 HFrEF-Patienten (28 % Frauen) zur Wirkung von Niedrig-Dosis-Digoxin (0,5–0,9 ng/ml) auf Verschlechterung der HI und kardiovaskulären Tod über 3 Jahre untersucht, stratifiziert nach Geschlecht.",
-    result:"Frauen waren jünger (71 vs. 73 Jahre), hatten höhere EF (34 vs. 33 %) und weniger Vorhofflimmern (23 vs. 32 %). Primärendpunkt bei Frauen: 14,1 vs. 19,7 Ereignisse/100 Patientenjahre unter Digoxin vs. Placebo (RR 0,71, 95%-KI 0,38–1,32); bei Männern 16,3 vs. 19,2 (RR 0,85, 95%-KI 0,63–1,14; p=0,610). Frauen benötigten niedrigere Digoxin-Dosen, Serum-Konzentrationen waren vergleichbar. Kardiovaskuläre Hospitalisierungen tendenziell häufiger bei Frauen unter Digoxin, Nebenwirkungen sonst vergleichbar.",
-    transfer:"Niederländische Multicenter-Studie, Versicherungssystem ähnlich Deutschland."
+    title:"Subkutaner ICD bei arrhythmogener Kardiomyopathie: Niedriges Komplikations- und angemessenes Schock-Risiko",
+    sum:"Multizentrische Kohortenstudie an 123 ACM-Patienten (Alter 40±15 Jahre, 67% männlich) mit subkutanem ICD über median 46 Monate; nach phänotypischen Kriterien: 25% rechtsventrikulär-dominant, 46% biventrikulär, 29% linksventrikulär-dominant.",
+    result:"Angemessene Schocks traten bei 18 Patienten (15%) auf – annualisierte Inzidenz 3,8% (95%-KI 2,3–6,0). Rechtsventrikulär-dominante Form (HR 2,53; 95%-KI 1,00–6,38; p=0,049) und niedrigere RVEF (HR 0,95 pro 1%; 95%-KI 0,91–0,99; p=0,009) waren unabhängig mit Arrhythmien assoziiert. Unangemessene Schocks bei 15 Patienten (12%, 3,2% annualisiert), meist durch Nichtherz-Oversensing (47%). Gerätekomplikationen: 2%, keine Explantationen wegen Versagenstherapie.",
+    transfer:"Italienische Register-Studie; S-ICD als Alternative zu transvenösem ICD in Deutschland Einzelfall-Entscheidung"
   },
   {
-    journal:"Eur Heart J Cardiovasc Imaging", year:"2026", pmid:"43244557",
-    author:"Fortuni F et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1093/ehjci/jeag384",
+    journal:"Open Heart", year:"2026", pmid:"43251157",
+    author:"Jakobsen EH et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1136/openhrt-2026-004610",
     pubtype:["Journal Article"], errata:[],
-    title:"HFrEF-Diagnostik: 2025-ASE-Kriterien reklassifizieren Patienten und verbessern funktionale Stratifizierung",
-    sum:"Retrospektive Auswertung von 700 stabilen HFrEF-Patienten zur Konkordanz zwischen 2025- und 2016-Kriterien der diastolischen Dysfunktion und deren prognostisches Differenzierungsvermögen; Primärer Endpunkt: Sterblichkeit oder HF-Hospitalisierung.",
-    result:"Nach 2025-Kriterien: 14 % keine DD, 31 % Grad 1, 38 % Grad 2, 17 % Grad 3. Nach 2016-Kriterien: 49 % Grad 1, 19 % Grad 2, 32 % Grad 3. Reklassifizierung bei 33 % (κ=−0,322, p&lt;0,001). Mit 2025-Klassifikation korrelierten höhere DD-Grade mit älterem Alter, fortgeschrittenerer NYHA-Klasse, höherem NT-proBNP und kürzerer 6-Minuten-Gehstrecke (p&lt;0,001). Gehstrecke sank progressiv über alle 2025-Kategorien (p&lt;0,001), 2016-Kriterien unterschieden Grad 2 und 3 nicht (p=0,277). Nach mittlerem Follow-up von 41 Monaten erreichten 293 Patienten den Primärendpunkt; Grad 2 und 3 DD waren mit vergleichbarer Diskriminationskraft Prädiktoren.",
-    transfer:"Italienische Universitätsklinik, europäische Richtlinien, direkt auf deutsche Echokardiographie-Praxis übertragbar."
+    title:"Intraventricular Leitungsverzögerungen erhöhen kardiovaskuläre Sterblichkeit",
+    sum:"Die Tromsø-Studie untersuchte an 10.155 Erwachsenen ohne selektive Einschlüsse, wie verschiedene Arten von Leitungsverzögerungen (LBBB, NSIVCD, RBBB, RVP) mit Sterblichkeit assoziiert sind.",
+    result:"Nach Adjustierung für kardiovaskuläre Risikofaktoren blieb die nichtspezifische intravenentrikuläre Leitungsverzögerung (NSIVCD) mit erhöhter kardiovaskulärer Mortalität unabhängig assoziiert (HR 1,79; 95%-KI 1,20–2,68). Für die anderen Leitungsverzögerungen ließ sich nach Adjustierung keine signifikante Assoziation mit Sterblichkeit nachweisen. Dies unterstreicht NSIVCD als eigenständigen Risikofaktor.",
+    transfer:"Norwegen, bevölkerungsbasiert; Befunde zur Risikostratifizierung übertragbar"
   },
   {
-    journal:"Eur Heart J Cardiovasc Imaging", year:"2026", pmid:"43244549",
-    author:"Donal E et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1093/ehjci/jeag383",
-    pubtype:["Journal Article"], errata:[],
-    title:"HCM-Screening mittels KI: Warnsignal ist keine Diagnose – kritische Bewertung erforderlich",
-    sum:"Editorials-/Viewpoint-Artikel zur kritischen Rethinking von hypertrophischer Kardiomyopathie-Screening in Routine-Echokardiographie bei Verwendung von künstlicher Intelligenz; warnt vor unkritischer Übernahme von KI-Flaggen.",
-    result:"KI-generierte Warnsignale dürfen nicht ohne weitere klinische und bildgebende Validierung als diagnostisch angesehen werden. Eine kritische ärztliche Bewertung, Bestätigung durch spezialisierte kardiovaskuläre Bildgebung und genetische Testung bleiben essentiell. Automatisierte Flaggen können zu Überdiagnose und unnötigen Kaskadenuntersuchungen führen, wenn sie nicht durch strukturierte, spezialisierte Bewertung ergänzt werden.",
-    transfer:"Französische und italienische Universitätszentren; grundsätzliche Warnung gilt für alle Echokardiographie-Labore einschließlich Deutschland."
+    journal:"JACC Cardiovasc Interv", year:"2026", pmid:"43251122",
+    author:"Felbel D et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1016/j.jcin.2026.08.040",
+    pubtype:["Journal Article", "Multicenter Study", "Observational Study"], errata:[],
+    title:"Mitralinsuffizienz verschlechtert 2-Jahres-Prognose nach Trikuspidal-TEER",
+    sum:"EuroTR-Registry untersuchte an 2.067 Patienten, wie begleitende Mitralinsuffizienz die Ergebnisse nach transkatheter-gesteuerte Trikuspidalklappenreparatur beeinflusst.",
+    result:"Moderate Mitralinsuffizienz (Grad 2+) war unabhängig mit 2-Jahres-Sterblichkeit assoziiert (adjustierte HR 1,45; 95%-KI 1,01–2,08; p=0,047), schwere Formen (Grad 3+/4+) mit HR 2,23 (95%-KI 1,01–4,88; p=0,046). NYHA-Klasse III/IV war bei Grad 2+ in 47,1% vs. 60,0% bei höherem Grad präsent. Suboptimale postprozedurales TR-Reduktion stieg mit MR-Schwere.",
+    transfer:"Europäische Register-Daten; Therapieentscheidung zu Versorgung begleitender Mitralerkrankung"
   },
   {
-    journal:"EuroIntervention", year:"2026", pmid:"43245218",
-    author:"Ren K et al.", pubdate:"21.12.2026",
-    added:"28.12.2026", doi:"10.4244/EIJ-D-26-00786",
+    journal:"Open Heart", year:"2026", pmid:"43251156",
+    author:"Andersson T et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1136/openhrt-2026-004563",
     pubtype:["Journal Article"], errata:[],
-    title:"Transkatheter-Trikuspidalklappenreparatur: 89 % der Patienten mit Rückgang der Regurgitation",
-    sum:"Eine prospektive Einarm-Studie untersuchte Sicherheit und Wirksamkeit des DragonFly-T-Systems zur perkutanen Trikuspidalklappenreparatur bei 52 Patienten mit schwerer sekundärer Trikuspidalisuffzienz (≥3+).",
-    result:"Bei 50 Patienten (96,2 %) gelang die erfolgreiche Implantation. Die Trikuspidalisuffzienz sank bei 89,8 % der Patienten um mindestens eine Graduierung; 69,3 % zeigten nach 12 Monaten noch höchstens moderate Insuffizienz. Die funktionale Kapazität verbesserte sich erheblich: 89,7 % erreichten NYHA-Klasse I/II. Die Lebensqualität stieg signifikant um 31,8 Punkte (p&lt;0,001), die Rate schwerwiegender Nebenereignisse betrug 5,8 % bei 12 Monaten.",
-    transfer:"Einarm-Design, internationale Studie; Ergebnisse unterstützen transkatheter-basierte Verfahren für Hochrisikopatienten."
+    title:"Genetisches Screening bei HCM: Maximalertrag beim initialen Screening",
+    sum:"Retrospektive Kohortenstudie untersuchte bei 637 Verwandten von 172 HCM-Patienten, wie oft und wann eine HCM diagnostiziert wird und welchen Nutzen wiederholtes Screening hat.",
+    result:"Pathogene/wahrscheinlich pathogene (P/LP) Varianten wurden bei 33% der Indexpatienten gefunden. Bei verfolgten Verwandten (n=318) wurde HCM in 9,1% (n=29) diagnostiziert, häufiger bei Trägern von P/LP-Varianten (19% vs. 6,4% ohne; p=0,01). Die meisten Fälle wurden beim initialen Screening erkannt; die Ausbeute bei wiederholtem Screening war gering, besonders bei P/LP-negativen Familien.",
+    transfer:"Schweden, 15-Jahr-Follow-up; Screening-Strategie für deutsches Familienscreening adaptierbar"
   },
   {
-    journal:"EuroIntervention", year:"2026", pmid:"43245217",
-    author:"Kobari Y et al.", pubdate:"21.12.2026",
-    added:"28.12.2026", doi:"10.4244/EIJ-D-26-00807",
-    pubtype:["Journal Article"], errata:[],
-    title:"Linksatriales Verschlussverfahren: Klinisches Risikoscore verbessert Schichtung bei HochRisiko-Patienten",
-    sum:"Im OCEAN-LAAC-Register wurden 2.031 Patienten zur Ohrverschlussbewertung nach Trial-Phänotypen und mittels eines klinischen 4-Punkte-Risikomaßstabs (Anämie, niedriges Albumin, Gebrechlichkeit, Funktionseinschränkung) stratifiziert; Primärer Endpunkt war Sterblichkeit, Schlaganfall oder Blutung über 3 Jahre.",
-    result:"1.673 (82,4 %) waren CLOSURE-AF-ähnlich, 358 (17,6 %) CHAMPION-AF-ähnlich. CLOSURE-AF-Patienten hatten höhere 3-Jahres-Inzidenz des Primärendpunktes (38,1 % vs. 23,7 %; adjustierte HR 1,36, 95%-KI 1,01–1,78; p=0,044). Innerhalb der CLOSURE-AF-Gruppe zeigte das Klinische-Marker-Modell höhere Diskriminationskraft als das konventionelle Risikomodell (C-Index: 0,651 vs. 0,523). Die Low-Risk-Gruppe hatte vergleichbare Ergebnisse wie CHAMPION-AF-Patienten, die High-Risk-Gruppe eine signifikant höhere adjustierte HR von 2,07 (95%-KI 1,42–3,02; p&lt;0,001) für den Primärendpunkt.",
-    transfer:"Japanische und europäische Zentren; vergleichbare interventionelle Versorgungsstrukturen."
+    journal:"JACC Cardiovasc Interv", year:"2026", pmid:"43251119",
+    author:"Thourani VH et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1016/j.jcin.2026.10.043",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:[],
+    title:"Trikuspidal-TTVR: Erhaltene TR-Reduktion bei verbesserter Lebensqualität",
+    sum:"TRISCEND-II randomisierte 400 Patienten mit schwerer Trikuspidaldregurgitation 2:1 zu transkathetergesteuerter Trikuspidalklappenersatz (TTVR) + optimale medikamentöse Therapie (OMT) oder OMT allein; nach 1 Jahr waren Crossover-Vorgänge erlaubt.",
+    result:"Nach 2 Jahren: Bei TTVR-Patienten hatten 94,9% ≤leichte Trikuspidaldregurgitation und der KCCQ-OS-Score (Lebensqualität) verbesserte sich um 17,8 Punkte. Im primären mIntent-to-Treat-Vergleich zeigten sich keine signifikanten Unterschiede in Gesamtsterblichkeit oder Herzinsuffizienz-Hospitalisierung. Eine post-hoc-Sensitivitätsanalyse, die für starke Crossover-Raten adjustierte, zeigte jedoch reduzierte Sterblichkeit nach TTVR.",
+    transfer:"USA/Europa-Studie; interventionelles Verfahren, begrenzt auf Mindestmengen-Zentren in Deutschland"
   },
   {
-    journal:"Int J Cardiol", year:"2027", pmid:"43198886",
-    author:"Bonanni F et al.", pubdate:"01.03.2027",
-    added:"16.12.2026", doi:"10.1016/j.ijcard.2026.135161",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Genetische Testung bei pädiatrischen Kardiomyopathien: Klinische und psychosoziale Implikationen",
-    sum:"Übersichtsarbeit zu klinischen, ethischen und psychosozialen Aspekten der genetischen Testung in diagnostischen, prädiktiven, reproduktiven und populationsgestützten Settings bei Kindern mit Kardiomyopathien aus italienischer Perspektive; Fokus auf multidisziplinäre Strategien.",
-    result:"Empfohlen wird ein individualiserter, familienorientierter Ansatz unter Berücksichtigung von altersabhängiger Penetranz, variabler Expressivität, unsicherer Genotyp-Phänotyp-Korrelation, begrenzter therapeutischer Handlbarkeit und psychosozialen Konsequenzen. Genetische Testung kann Ätiologie klären, syndromische oder metabolische Störungen aufdecken, Prognose informieren, Kaskadenscreening ermöglichen und bei nicht betroffenen Risiko-Minderjährigen unnötige Nachverfolgung vermeiden. Empfohlen wird Shared Decision-Making unter Respekt der wachsenden Autonomie des Kindes. Genomisches Neugeborenen-Screening bleibt auf sorgfältig kuratierte Gen-Erkrankungs-Assoziationen beschränkt.",
-    transfer:"Italienische multizentrische Perspektive mit europäischen Standards; Leitlinien-Prinzipien auf deutsches Gesundheitssystem übertragbar."
+    journal:"Am J Cardiol", year:"2026", pmid:"43251038",
+    author:"Farouk LH et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1016/j.amjcard.2026.12.036",
+    pubtype:["Journal Article"], errata:[],
+    title:"Linksventrikuläre Thromben nach vorderem Herzinfarkt: Nachträgliche Detektion und Langzeitverlauf",
+    sum:"Prospektive Studie an 131 Patienten mit vorderem ST-Hebungsinfarkt und LVEF ≤40% untersuchte mittels wiederholter Echokardiografie, wann Thromben erstmals erkannt werden und wie sie sich entwickeln.",
+    result:"Linksventrikuläre Thromben wurden bei 17 von 131 Patienten (13,0%) nachgewiesen – 10 bei erste Folgevisite, 4 bei zweiter, 3 bei dritter. Frühe Thromben waren häufiger protrudierend und mobil, später aufgetretene eher mural und immobil. Vorangegangene KHK/früherer Infarkt (adjustierte OR 6,69; 95%-KI 1,66–28,70; p=0,008) waren unabhängig assoziiert. Schlaganfall/TIA trat in 3,8%, Blutung in 3,1% auf; 9,9% starben in 3 Monaten.",
+    transfer:"Ägypten; serielles Echokardiografie-Screening im Folgeinfarkt ist Praxis in deutschen Zentren"
+  },
+  {
+    journal:"Am Heart J", year:"2026", pmid:"43243850",
+    author:"Vedanthan R et al.", pubdate:"27.12.2026",
+    added:"27.12.2026", doi:"10.1016/j.ahj.2026.107704",
+    pubtype:["Journal Article"], errata:[],
+    title:"Raumluftfilter bei Herzinsuffizienz: Studie zu Umweltintervention bei Luftverschmutzung",
+    sum:"Doppelblinde RCT plant Einschluss von 600 Patienten mit HFrEF (LVEF ≤40%) in 3 indischen Städten, randomisiert zu HEPA-Luftfilter oder Scheinfiter über 12 Monate; primärer Endpunkt ist Änderung des 6-Minuten-Gehtests.",
+    result:"Bereits 459 Patienten eingeschlossen (Stand November 2026). Sekundäre Endpunkte: Hospitalisierung, Sterblichkeit, Blutdruck, Lebensqualität. Eine Mediationsanalyse wird untersuchen, ob die PM2,5-Reduktion den kardialen Nutzen vermittelt. Modifikationsanalyse bewertet Einfluss von Umgebungsverschmutzung und Saisonalität.",
+    transfer:"Indien (Länder mit niedriger Einkommensgruppe); Umwelt-Präventionsansatz in Deutschland nicht relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2501,7 +2511,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "29.12.2026";
+const NEWS_STAND = "30.12.2026";
 const NEWS = [
   {titel:"Herzinfarkt an Feiertagen: Herzstiftung warnt vor Zögern beim Notruf", datum:"2026-12-21", url:"https://www.monitor-versorgungsforschung.de/news/herzinfarkt-an-feiertagen-herzstiftung-warnt-vor-zoegern-beim-notruf/"},
   {titel:"FinanzKommission Gesundheit: Think Tank Herz-Kreislauf fordert Bundesstiftung für Prävention und Aktionsplan", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-think-tank-herz-kreislauf-fordert-bundesstiftung-fuer-praevention-und-aktionsplan/"},

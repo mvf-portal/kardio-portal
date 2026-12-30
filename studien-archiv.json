@@ -1,5 +1,135 @@
 [
  {
+  "pmid": "43252948",
+  "journal": "Circ Arrhythm Electrophysiol",
+  "year": "2026",
+  "author": "Migliore F et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1161/CIRCEP.126.015418",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italienische Register-Studie; S-ICD als Alternative zu transvenösem ICD in Deutschland Einzelfall-Entscheidung",
+  "title": "Subkutaner ICD bei arrhythmogener Kardiomyopathie: Niedriges Komplikations- und angemessenes Schock-Risiko",
+  "sum": "Multizentrische Kohortenstudie an 123 ACM-Patienten (Alter 40±15 Jahre, 67% männlich) mit subkutanem ICD über median 46 Monate; nach phänotypischen Kriterien: 25% rechtsventrikulär-dominant, 46% biventrikulär, 29% linksventrikulär-dominant.",
+  "result": "Angemessene Schocks traten bei 18 Patienten (15%) auf – annualisierte Inzidenz 3,8% (95%-KI 2,3–6,0). Rechtsventrikulär-dominante Form (HR 2,53; 95%-KI 1,00–6,38; p=0,049) und niedrigere RVEF (HR 0,95 pro 1%; 95%-KI 0,91–0,99; p=0,009) waren unabhängig mit Arrhythmien assoziiert. Unangemessene Schocks bei 15 Patienten (12%, 3,2% annualisiert), meist durch Nichtherz-Oversensing (47%). Gerätekomplikationen: 2%, keine Explantationen wegen Versagenstherapie.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251157",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Jakobsen EH et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/openhrt-2026-004610",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Norwegen, bevölkerungsbasiert; Befunde zur Risikostratifizierung übertragbar",
+  "title": "Intraventricular Leitungsverzögerungen erhöhen kardiovaskuläre Sterblichkeit",
+  "sum": "Die Tromsø-Studie untersuchte an 10.155 Erwachsenen ohne selektive Einschlüsse, wie verschiedene Arten von Leitungsverzögerungen (LBBB, NSIVCD, RBBB, RVP) mit Sterblichkeit assoziiert sind.",
+  "result": "Nach Adjustierung für kardiovaskuläre Risikofaktoren blieb die nichtspezifische intravenentrikuläre Leitungsverzögerung (NSIVCD) mit erhöhter kardiovaskulärer Mortalität unabhängig assoziiert (HR 1,79; 95%-KI 1,20–2,68). Für die anderen Leitungsverzögerungen ließ sich nach Adjustierung keine signifikante Assoziation mit Sterblichkeit nachweisen. Dies unterstreicht NSIVCD als eigenständigen Risikofaktor.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251156",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Andersson T et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/openhrt-2026-004563",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, 15-Jahr-Follow-up; Screening-Strategie für deutsches Familienscreening adaptierbar",
+  "title": "Genetisches Screening bei HCM: Maximalertrag beim initialen Screening",
+  "sum": "Retrospektive Kohortenstudie untersuchte bei 637 Verwandten von 172 HCM-Patienten, wie oft und wann eine HCM diagnostiziert wird und welchen Nutzen wiederholtes Screening hat.",
+  "result": "Pathogene/wahrscheinlich pathogene (P/LP) Varianten wurden bei 33% der Indexpatienten gefunden. Bei verfolgten Verwandten (n=318) wurde HCM in 9,1% (n=29) diagnostiziert, häufiger bei Trägern von P/LP-Varianten (19% vs. 6,4% ohne; p=0,01). Die meisten Fälle wurden beim initialen Screening erkannt; die Ausbeute bei wiederholtem Screening war gering, besonders bei P/LP-negativen Familien.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251122",
+  "journal": "JACC Cardiovasc Interv",
+  "year": "2026",
+  "author": "Felbel D et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.jcin.2026.08.040",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Europäische Register-Daten; Therapieentscheidung zu Versorgung begleitender Mitralerkrankung",
+  "title": "Mitralinsuffizienz verschlechtert 2-Jahres-Prognose nach Trikuspidal-TEER",
+  "sum": "EuroTR-Registry untersuchte an 2.067 Patienten, wie begleitende Mitralinsuffizienz die Ergebnisse nach transkatheter-gesteuerte Trikuspidalklappenreparatur beeinflusst.",
+  "result": "Moderate Mitralinsuffizienz (Grad 2+) war unabhängig mit 2-Jahres-Sterblichkeit assoziiert (adjustierte HR 1,45; 95%-KI 1,01–2,08; p=0,047), schwere Formen (Grad 3+/4+) mit HR 2,23 (95%-KI 1,01–4,88; p=0,046). NYHA-Klasse III/IV war bei Grad 2+ in 47,1% vs. 60,0% bei höherem Grad präsent. Suboptimale postprozedurales TR-Reduktion stieg mit MR-Schwere.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251119",
+  "journal": "JACC Cardiovasc Interv",
+  "year": "2026",
+  "author": "Thourani VH et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.jcin.2026.10.043",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "USA/Europa-Studie; interventionelles Verfahren, begrenzt auf Mindestmengen-Zentren in Deutschland",
+  "title": "Trikuspidal-TTVR: Erhaltene TR-Reduktion bei verbesserter Lebensqualität",
+  "sum": "TRISCEND-II randomisierte 400 Patienten mit schwerer Trikuspidaldregurgitation 2:1 zu transkathetergesteuerter Trikuspidalklappenersatz (TTVR) + optimale medikamentöse Therapie (OMT) oder OMT allein; nach 1 Jahr waren Crossover-Vorgänge erlaubt.",
+  "result": "Nach 2 Jahren: Bei TTVR-Patienten hatten 94,9% ≤leichte Trikuspidaldregurgitation und der KCCQ-OS-Score (Lebensqualität) verbesserte sich um 17,8 Punkte. Im primären mIntent-to-Treat-Vergleich zeigten sich keine signifikanten Unterschiede in Gesamtsterblichkeit oder Herzinsuffizienz-Hospitalisierung. Eine post-hoc-Sensitivitätsanalyse, die für starke Crossover-Raten adjustierte, zeigte jedoch reduzierte Sterblichkeit nach TTVR.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251038",
+  "journal": "Am J Cardiol",
+  "year": "2026",
+  "author": "Farouk LH et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.amjcard.2026.12.036",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ägypten; serielles Echokardiografie-Screening im Folgeinfarkt ist Praxis in deutschen Zentren",
+  "title": "Linksventrikuläre Thromben nach vorderem Herzinfarkt: Nachträgliche Detektion und Langzeitverlauf",
+  "sum": "Prospektive Studie an 131 Patienten mit vorderem ST-Hebungsinfarkt und LVEF ≤40% untersuchte mittels wiederholter Echokardiografie, wann Thromben erstmals erkannt werden und wie sie sich entwickeln.",
+  "result": "Linksventrikuläre Thromben wurden bei 17 von 131 Patienten (13,0%) nachgewiesen – 10 bei erste Folgevisite, 4 bei zweiter, 3 bei dritter. Frühe Thromben waren häufiger protrudierend und mobil, später aufgetretene eher mural und immobil. Vorangegangene KHK/früherer Infarkt (adjustierte OR 6,69; 95%-KI 1,66–28,70; p=0,008) waren unabhängig assoziiert. Schlaganfall/TIA trat in 3,8%, Blutung in 3,1% auf; 9,9% starben in 3 Monaten.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43243850",
+  "journal": "Am Heart J",
+  "year": "2026",
+  "author": "Vedanthan R et al.",
+  "pubdate": "27.12.2026",
+  "added": "27.12.2026",
+  "doi": "10.1016/j.ahj.2026.107704",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien (Länder mit niedriger Einkommensgruppe); Umwelt-Präventionsansatz in Deutschland nicht relevant",
+  "title": "Raumluftfilter bei Herzinsuffizienz: Studie zu Umweltintervention bei Luftverschmutzung",
+  "sum": "Doppelblinde RCT plant Einschluss von 600 Patienten mit HFrEF (LVEF ≤40%) in 3 indischen Städten, randomisiert zu HEPA-Luftfilter oder Scheinfiter über 12 Monate; primärer Endpunkt ist Änderung des 6-Minuten-Gehtests.",
+  "result": "Bereits 459 Patienten eingeschlossen (Stand November 2026). Sekundäre Endpunkte: Hospitalisierung, Sterblichkeit, Blutdruck, Lebensqualität. Eine Mediationsanalyse wird untersuchen, ob die PM2,5-Reduktion den kardialen Nutzen vermittelt. Modifikationsanalyse bewertet Einfluss von Umgebungsverschmutzung und Saisonalität.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43245218",
   "journal": "EuroIntervention",
   "year": "2026",
