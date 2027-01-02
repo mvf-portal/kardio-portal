@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43263610",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "De Groote S et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1136/openhrt-2026-004248",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Belgische, italienische, spanische Zentren; europäische Versorgungslandschaft, hohes Übertragungspotenzial.",
+  "title": "Melody-Klappe fünfmal häufiger für Endokarditis verantwortlich als SAPIEN-Prothese",
+  "sum": "Systematische Übersichtsarbeit und Metaanalyse von 31 Studien mit 5.083 Patienten nach perkutaner Pulmonalklappenimplantation zur Endokarditisrate beider Ventiltypen.",
+  "result": "Melody-Ventile: kumulierte Endokarditisinsidenz 9,7 % (95%-KI 7,8–11,9 %; I²=66,7 %). SAPIEN-Ventile: 1,9 % (95%-KI 1,3–2,9 %; I²=0,0 %). Gesamtzahl infizierter Patienten: 377 von 5.083 (359 Melody, 18 SAPIEN). Endokarditisassoziierte Mortalität: 0,56 % (95%-KI 0,19–1,66 %); kein signifikanter Unterschied zwischen Ventiltypen (p=0,67). Unterschied unabhängig von Verfügbarkeitszeitrahmen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263351",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "Wang W et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135201",
+  "pubtype": [
+   "Editorial"
+  ],
+  "errata": [],
+  "transfer": "Chinesische Zentren, aber Frailty-Klassifikationen international standardisiert, auf deutsche Altersmedizin übertragbar.",
+  "title": "Frailty bei akuter Herzinsuffizienz als Prognose- und Therapie-Determinante – Review und Implikationen",
+  "sum": "Übersichtsarbeit zu klinischer Bedeutung von Frailty-Phänotyp bei akuter Herzinsuffizienz für Prognose und Behandlungsentscheidungen.",
+  "result": "Frailty (körperliche Schwäche, erhöhte Vulnerabilität) korreliert mit schlechterer Akut-HF-Prognose. Zentrale Erkenntnisse: (1) Frailty-Score verbessert Risikostratifizierung jenseits klassischer Indikatoren; (2) Konservative vs. invasive Therapie muss Frailty-Status berücksichtigen; (3) Ältere Patienten mit Frailty zeigen unterschiedliches Ansprechen auf SGLT2-Hemmer und andere Neusubstanzen; (4) Geriatrisches Assessment in HF-Kliniken unternutzt; (5) Kardiogeriatrie-Spezialisierung erforderlich.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263349",
+  "journal": "Int J Cardiol",
+  "year": "2026",
+  "author": "Fortuni F et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ijcard.2026.135211",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italienisches Versicherungssystem, vergleichbares Dokumentationsniveau; direkt auf deutsche HF-Register übertragbar.",
+  "title": "Nierenstoffwechselbelastung verschlechtert Herzinsuffizienz-Prognose signifikant",
+  "sum": "Prospektive italienische Multizenterstudie mit 4.724 Herzinsuffizienz-Patienten und 12-Monats-Follow-up zur Bedeutung kombinierter Nieren-, Stoffwechsel- und Gewichtsfaktoren.",
+  "result": "Bei fehlenden renalen-metabolischen Faktoren (22,2 %): Baseline. Mit einem Faktor (40,8 %): Hazard Ratio (HR) 1,44 (95%-KI 1,07–1,94). Mit zwei Faktoren (27,6 %): HR 1,80 (95%-KI 1,33–2,43). Mit allen drei Faktoren Übergewicht/Adipositas, Diabetes und chronische Nierenerkrankung (9,4 %): HR 1,80 (95%-KI 1,27–2,54; p=0,0007). Chronische Nierenerkrankung war der stärkste Prognosefaktor. SGLT2-Hemmer und GLP-1-Rezeptoragonisten wurden unterproportional verschrieben (14,8 % bei allen drei Faktoren).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263183",
+  "journal": "Lancet",
+  "year": "2027",
+  "author": "Nordestgaard BG et al.",
+  "pubdate": "02.01.2027",
+  "added": "31.12.2026",
+  "doi": "10.1016/S0140-6736(26)01670-3",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Expertenkonsensus, mehrsprachiger Raum, direkt auf deutsches Gesundheitssystem übertragbar.",
+  "title": "Lipidmanagement senkt Herzinfarkt- und Schlaganfallrisiko – Leitlinie zur optimalen Umsetzung",
+  "sum": "Europäische Expertenleitlinie zur Diagnose und Therapie von Lipidstörungen zur primären und sekundären Prävention von kardiovaskulären Ereignissen mit Fokus auf Implementierungsbarrieren und Therapietreue.",
+  "result": "Extensive klinische Evidenz belegt: Senkung des LDL-Cholesterin und atherogenisierender Lipoproteine reduziert signifikant Herzinfarkt- und Schlaganfallrisiko. Zentrale Erkenntnisse: (1) Internationale Leitlinien empfehlen Lipidsenker als Eckpfeiler der kardiovaskulären Prävention; (2) Umsetzung bleibt suboptimal; (3) Adhärenz und Nebenwirkungstoleranz sind Schlüsselbarrieren; (4) Familiale Lipidstörungen erfordern spezialisierte Ansätze; (5) Ressourcenunterschiede zwischen Ländern müssen berücksichtigt werden.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43245214",
+  "journal": "EuroIntervention",
+  "year": "2026",
+  "author": "Tarantini G et al.",
+  "pubdate": "21.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.4244/EIJ-D-26-00670",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Europäische Multizenterstudie (Italien, Österreich, Frankreich, Deutschland, Polen, UK), unmittelbar relevant für europäische Stroke-Versorgung.",
+  "title": "SAFE-PFO-Studie vergleicht erstmals zwei PFO-Verschlussgeräte bei 1.260 Patienten in Europa",
+  "sum": "Prospektive europäische Multizenterstudie (60 Zentren, 1.260 Patienten) mit Randomisierung zu Cocoon- oder Amplatzer-Okkluder nach kryptogenem Schlaganfall/TIA; Primärendpunkt Schlaganfall-/TIA-Rezidiv oder Mortalität in 12 Monaten.",
+  "result": "Studienprotokoll: prospektive, multizentrische, randomisierte, kontrollierte, verblindete Studie zur Nichtunterlegenheit des Cocoon-Okkluders gegenüber Amplatzer (inklusive Amplatzer Talisman). Einschluss: Patienten nach kürzlichem kryptogenem Schlaganfall oder TIA, kandidaten für perkutane PFO-Verschließung. Primärer Endpunkt: Schlaganfallrezidiv oder TIA + Gesamtmortalität bei 12 Monaten nach Intervention (Erstzahl zeigt Studiendesign, konkrete Ergebnisse ausstehend).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43219043",
+  "journal": "J Am Coll Cardiol",
+  "year": "2026",
+  "author": "Ono R et al.",
+  "pubdate": "08.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1016/j.jacc.2026.11.098",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK und internationale Zentren, aber Datenmuster und SGLT2-Hemmer-Effektivität global vergleichbar.",
+  "title": "Kardiovaskulär-renal-hepatisch-metabolisches Syndrom erhöht Herzinsuffizienz-Sterblichkeit unabhängig von EF",
+  "sum": "Post-hoc-Analyse zweier großer Herzinsuffizienz-Studien (SGLT2-Hemmer-Trials) zu Prävalenz und Prognosebedeutung kombinierter Organkomorbidität.",
+  "result": "Kardiovaskulär-renal-hepatisch-metabolisches Syndrom (ein Organbefall je Kategorie) prävalent in HFrEF und HFpEF. Präsenz unabhängig mit Sterblichkeit und kardialen Hospitalisierungen assoziiert. Stratifikation jenseits einzelner Laborwerte notwendig. Therapieansätze müssen organ-übergreifend optimiert werden.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43259353",
   "journal": "Eur Heart J",
   "year": "2026",
